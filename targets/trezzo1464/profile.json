@@ -213,7 +213,7 @@
   {
    "date": "2026-12-12",
    "kind": "key from source",
-   "what": "Found the period key sheet for this system in Cremona, Biblioteca Statale, ms. Albertoni 97, f. 101v (DECODE R9981, 26 Aug 1460, 'Zifra novissima cum Antonio de Trezo'); all 24 values first compared with key_full_v1.json agree; of the signs whose labels can be matched, 59 agree, 15 are compatible and 3 differ (ar = en, delta = id, 4^ = us; cremona_key_f101v.md). Three AI readings of a small image; f. 392 not yet decoded with it.",
+   "what": "Found the period key sheet for this system in Cremona, Biblioteca Statale, ms. Albertoni 97, f. 101v (DECODE R9981, 26 Aug 1460, 'Zifra novissima cum Antonio de Trezo'); 24 values first compared with key_full_v1.json: same syllable or the same value in shorter or longer form; of the signs whose labels can be matched, 59 agree, 15 are compatible and 3 differ (ar = en, delta = id, 4^ = us; cremona_key_f101v.md). Three AI readings of a small image; f. 392 not yet decoded with it.",
    "result": "worked"
   }
  ],
