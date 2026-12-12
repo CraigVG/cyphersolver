@@ -161,6 +161,14 @@
     "texts": [
       {
         "doc": "6238",
+        "reading_review": {
+         "grade": "B",
+         "by": "PR review of #2006 (AI agent, for the maintainers); not a person",
+         "date": "2026-12-12",
+         "reader_kind": "model",
+         "independent": true,
+         "note": "Decryption read as Russian sentences across 550 cells; 53/89 words exact, 28 emended and 8 unread, all marked; key reproduced (z 16.45); transcription of PDF p. 63 sampled and matches."
+        },
         "label": "Catalogue 6238 · 1919-12-07 · Georgy Chicherin → Maxim Litvinov (Copenhagen)",
         "state": "read in part",
         "language": "ru",
