@@ -173,13 +173,21 @@
       },
       {
         "who": "gemini4carbon",
-        "role": "verification",
+        "role": "pointer",
         "note": "tttzqw with Gemini 4 Carbon published the Stomoniakov columnar solver and the Russian Wikipedia corpus reused here. The order for this telegram was fitted separately."
       }
     ],
     "texts": [
       {
         "doc": "6784",
+        "reading_review": {
+         "grade": "B",
+         "by": "PR review of #1981 (AI agent, for the maintainers); not a person",
+         "date": "2026-12-12",
+         "reader_kind": "model",
+         "independent": true,
+         "note": "Read decryption.txt and reading_ru.md as Russian: continuous, grammatical sentences (Joffe asks for the Health Commissariat whether the delegation's doctor Frid may be taken into service, with his Kamchatka and Trebizond posts, the permit and the relocation allowance) that join the clear header and the clear closing. Re-applied key.json to the 558 letters and got decryption.txt exactly. B, not A: 25 of 88 words carry a bracketed letter (reception errors, 12 of 29 the Morse pairs и/н, и/м, о/с; ц, э are absent from the wire), so holes fall in every sentence. Scan not seen."
+        },
         "label": "Catalogue 6784 · 1921-02-04 · Adolf Joffe, Riga → Georgy Chicherin, Moscow",
         "state": "read in part",
         "language": "ru",
