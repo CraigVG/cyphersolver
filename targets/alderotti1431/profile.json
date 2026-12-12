@@ -250,6 +250,14 @@
     "read_share": 0.821,
     "cipher_words": 240,
     "holes": 43,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1960 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-12",
+     "note": "Read both reading files as sentences. R3770 L02-L06 and L14-L16 and R3769 L04-L09 give coherent Italian (Iacopuccio messer into Florentine service, Pope, Queen of Apulia, 'non poso più sostenere'); each sentence still has holes and the spelling is raw 1430s, normalised in the translations. Word count 255/311 reproduced; frozen coverage test rerun (0.531, z 23.8). Images (DECODE reader accounts) not opened, so the transcription is not checked. B."
+    },
     "summary": "A lord the key names Iacopuccio messer (cover word galea; probably Jacopo Caldora) went into the Pope's service with [twelve] hundred foot; Alderotti can hold him until [mid]-[February] so that he takes no other engagement; he is not driven by poverty, [could] enlist two thousand foot of the finest company of [Italy], and [both] his [sons] will follow him; do not be surprised if the demand seems large; this morning [someone] mounted his horse.",
     "clear_markup": "{}"
    },
@@ -265,6 +273,14 @@
     "read_share": 0.817,
     "cipher_words": 71,
     "holes": 13,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1960 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-12",
+     "note": "Read both reading files as sentences. R3770 L02-L06 and L14-L16 and R3769 L04-L09 give coherent Italian (Iacopuccio messer into Florentine service, Pope, Queen of Apulia, 'non poso più sostenere'); each sentence still has holes and the spelling is raw 1430s, normalised in the translations. Word count 255/311 reproduced; frozen coverage test rerun (0.531, z 23.8). Images (DECODE reader accounts) not opened, so the transcription is not checked. B."
+    },
     "summary": "No answer after 27 days: Iacopuccio is not [disposed] to come into Florentine service for less than first written; with great trouble Alderotti has held him; he will not [employ] a single horse; please answer [outright] and quickly, for Alderotti cannot hold out any longer.",
     "clear_markup": "{}"
    }
