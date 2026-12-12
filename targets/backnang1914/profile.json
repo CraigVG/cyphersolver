@@ -136,6 +136,7 @@
    "statistical test"
   ],
   "provenance": "contributed",
+  "key_file": "key.json",
   "credits": [
    {
     "who": "vandergalien",
@@ -161,6 +162,15 @@
     "translation": "translation.md",
     "summary": "Adolf is going to Ludwigsburg and will come on the nine o'clock train that evening; Pauline is to come, and be sure to; everything else by word of mouth.",
     "note": "25 words, 23 read; un[d] and Ku[ß] have a supplied letter.",
+    "reading_review": {
+      "grade": "A",
+      "by": "PR review of #1980 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read the nine lines against the museum IIIF image; the key (digits 1-5 vowels, 6 7 8 9 0 = l n m r s) holds on every sign and the German reads as a coherent message. Holes: only the overwritten Ku[ß] and the cut-off un[d]."
+    },
+    "floor_used": true,
     "cipher_words": 25,
     "holes": 2,
     "read_share": 0.92
