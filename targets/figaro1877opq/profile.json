@@ -89,7 +89,7 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
+   "exists": "no",
    "found": "not found",
    "used": false,
    "where": "No earlier reading of the notices was found in Didier Müller's archive, Daniel Navarro Leiva's repository, aureleindicia/figaro-cryptogrammes, Eppie/figaro-ciphers, Cyphersolver (catalogue, targets, open PRs and issues), Zenodo, Google Books, Cryptiana or Klaus Schmeh's blog (PRIOR_ART.md, 11 Dec 2026). George Lasry's lists were not checked and the DECODE search form was not submitted."
@@ -213,6 +213,14 @@
     "cipher_words": 7,
     "holes": 3,
     "read_share": 0.571429,
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #1962 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read as a sentence: Demain j[e]udi, Miromesnil, deu[x] heur[es] et demi, Pardon, with three bracketed words (the writer's jiudi, clipped deux and heures). Crops opened, SHA-256 matches, transcription matches the print, replay.py reproduced. The added values 12=h and 15=j each make words in other notices of the series, but each rests on a single word inside the claim. Place names are interpretation."
+    },
     "note": "Every cipher group gives a word under the table; 12 = h and 15 = j are the two values added here. The writer spells jiudi and drops the endings of deux heures; the reading marks those letters. Miromenil is the period spelling of Miromesnil. Measured: 7 cipher words, 3 with a bracket or hole (j[e]udi, deu[x], heur[es]); 33 signs, 0 unread."
    },
    {
@@ -229,6 +237,14 @@
     "cipher_words": 3,
     "holes": 0,
     "read_share": 1.0,
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #1962 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Coherent abbreviated French with three phonetic cipher words (plesier, pari, ofemon) and a German close. Crop opened, SHA-256 matches, transcription matches the print. Place names (Paris, Offémont) are interpretation."
+    },
     "note": "The three cipher groups read literally plesier, pari and ofemon under the published table alone. Plaisir, Paris and Offémont (Oise) are the likely meanings; the reading keeps the printed letters. The rest of the notice is clear, abbreviated French and a German close. Measured: 3 cipher words, 0 with a bracket or hole; 17 signs, 0 unread."
    }
   ],
