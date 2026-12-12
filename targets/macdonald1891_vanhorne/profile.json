@@ -178,6 +178,14 @@
   "texts": [
    {
     "doc": "vanhorne-1891-02-02",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1997 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in decryption_vanhorne.txt and reading_vanhorne.md: nine of ten cipher words give a continuous English wire (wire Free Press ... Sir Donald candidate) that agrees with the 7 February Scarth telegram; offset -1002 follows Brown’s published -1000-day rule. One hole (nape, [?paper]) stays marked. A: coherent sentences. Scan not rechecked by the reviewer."
+    },
     "label": "Sir John A. Macdonald to W. C. Van Horne, 2 February 1891",
     "transcription": "transcription_vanhorne.txt",
     "decryption": "decryption_vanhorne.txt",
