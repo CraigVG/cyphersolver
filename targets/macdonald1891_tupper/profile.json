@@ -172,6 +172,14 @@
   "texts": [
    {
     "doc": "tupper-1891-01-22",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #1995 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in decryption_tupper.txt and reading_tupper.md: 16 of 16 cipher words give continuous English with the clear lead-in; the offset 1256 matches the published 1234+day rule and ranks first of 25,000 offsets on word frequency; transcription checked against the LAC image e008466328 (all 16 code words and the clear text agree). A: coherent sentences. Other telegrams not rechecked."
+    },
     "label": "Sir John A. Macdonald to Sir Charles Tupper, 22 January 1891",
     "transcription": "transcription_tupper.txt",
     "decryption": "decryption_tupper.txt",
