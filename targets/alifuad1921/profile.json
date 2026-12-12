@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "B-0325",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "CAW-WBH I.301.8.658/1, PDF pp. 51, 53",
    "date": "25 Mar 1921 (Polish docket, 00:07)",
    "year": 1921,
@@ -37,7 +37,7 @@
   },
   {
    "id": "B-0327",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "CAW-WBH I.301.8.658/1, PDF pp. 66-74",
    "date": "27 Mar 1921 (Polish docket, 03:33)",
    "year": 1921,
@@ -69,7 +69,7 @@
   },
   {
    "id": "7003",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "CAW-WBH I.301.8.658/3, PDF pp. 63-69, Polish reception L.dz. 3839",
    "date": "26 Mar 1921 (Polish docket, 02:10; L.dz. 3839)",
    "year": 1921,
@@ -101,7 +101,7 @@
   },
   {
    "id": "B-0330",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "CAW-WBH I.301.8.658/1, PDF pp. 29, 31",
    "date": "30 Mar 1921 (Polish docket, 22:58)",
    "year": 1921,
@@ -133,7 +133,7 @@
   },
   {
    "id": "B-0331",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "CAW-WBH I.301.8.658/1, PDF pp. 32-38",
    "date": "31 Mar 1921 (Polish docket, 01:47)",
    "year": 1921,
@@ -328,7 +328,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key B was recovered by annealing a letter-and-space model of Ottoman Turkish on the intercepts alone, then corrected by reading; the printed text of the report was found only afterwards.",
@@ -374,7 +374,7 @@
    {
     "doc": "B-0325",
     "label": "B-0325 · 658/1 pp. 51, 53 · counts 1150-1550",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ota",
     "transcription": [
      "transcription/B-0325.txt"
@@ -394,7 +394,7 @@
      "7003"
     ],
     "label": "B-0327 and catalogue 7003 · counts 2400-3500 from both receptions (7003 covers 2750-3500), collated",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ota",
     "transcription": [
      "transcription/B-0327.txt",
@@ -415,7 +415,7 @@
    {
     "doc": "B-0330",
     "label": "B-0330 · 658/1 pp. 29, 31 · counts 3500-4000",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ota",
     "transcription": [
      "transcription/B-0330.txt"
@@ -432,7 +432,7 @@
    {
     "doc": "B-0331",
     "label": "B-0331 · 658/1 pp. 32-38 · counts 4300-5300, signed Ali Fuad",
-    "state": "read in part",
+    "state": "decoded, not read",
     "language": "ota",
     "transcription": [
      "transcription/B-0331.txt"

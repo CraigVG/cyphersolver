@@ -1,7 +1,9 @@
 # alifuad1921: key B of the Ankara embassy letter cipher, Moscow 1921 (Polish intercepts, CAW I.301.8.658)
 
-Status: read in part. Method: **key recovered from ciphertext-only**. Catalogue: **7003** (and four sheets of the same
-report that are not in the catalogue).
+Status: decoded, not read (key recovered; 154 of 463 cipher words, 33%, read with nothing supplied, holes in most
+sentences; not reviewed by a reader of Ottoman Turkish). Method: **key recovered from ciphertext-only**. Catalogue:
+**7003** (and four sheets of the same report that are not in the catalogue). Relabelled on 12 Dec 2026 by the
+maintainers from "read in part" to "decoded, not read"; the counts are unchanged.
 
 ## What the documents are
 
