@@ -1,5 +1,7 @@
 # dioikitikon1925: the Greek Ministry of the Interior code, key "Διοικητικόν 1925" (Crete, Epirus, Thrace, 1928-1929)
 
+Status: in progress. Not read; the key is partial (266 of 973 groups placed on a page); not written up.
+
 ## What this is
 Sixteen cipher telegrams of 1928-1929 in the Venizelos archive (National Research Foundation "Eleftherios K. Venizelos",
 venizelosarchives.gr; Benaki Museum deposit, folders 173.103-173.106), sent to the Prime Minister's office by the
@@ -88,6 +90,16 @@ from the glosses and tested on telegrams held out from the build. The telegrams 
   173.107-173.113, the Thrace and Macedonia administrations).
 - Readings of the sixteen telegrams: the clerks' glosses give most of them; a reading would need the glosses settled by
   a second reader and the unglossed groups placed.
+
+## Escalation
+- [x] siblings: the sixteen telegrams of folders 173.103-173.106 are all in this one key; the clerks' pencil glosses and the
+  decipherment of 8 Dec 1928 (173.104.19) are the source of every word
+- [ ] clear-pages: glossed telegrams of 1928-1932 in Benaki folders 173.102 and 173.107-173.113 not yet looked at
+- [x] known-keys: Rangavis 1890 and Philaretos 1915 dictionaries tested and ruled out; the 1937 printing of the
+  dictionary is the one used
+- [ ] print: pages 36 onwards of the dictionary and the 1925 edition not online (needs the archive or a library copy)
+- [x] key-rebuild: row order and page labels rebuilt from the glosses (`KEY.md`, `key/anchors_build.tsv`)
+- [x] retry: round 1 of the held-out test missed (4 scorable glosses, pass mark 5); round 2 run with the rule unchanged
 
 ## Credits
 Contemporary readings: the clerks of the Prime Minister's office who glossed the telegrams and wrote the decipherment of
