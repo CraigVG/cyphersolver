@@ -73,8 +73,8 @@ That reading was not scored and is not offered here.
 ## Rerunning the files
 From `targets/sforza1598/`:
 - `python -I cremona_key_f47/compare_gupta.py outside_prabal-rje_2026-11-19 H1 cremona_key_f47/readings/key_H1.tsv cremona_key_f47/readings/letter_H1.txt` (and the same with H2) gives `compare_H1.tsv` and `compare_H2.tsv`.
-- In `cremona_key_f47/test1_R5516/`: `python -I measure_G.py key_settled_G.tsv lex_italian.txt 1000 inputs/settled_R5516.txt` gives `RESULT_G.txt`.
-- In `cremona_key_f47/test2_R5522/`: `python -I measure_H.py lex_italian.txt 1000 inputs/key_H1.tsv inputs/letter_H1.txt` (and with H2) gives `RESULT_H.txt`.
+- In `cremona_key_f47/test1_R5516/`: `python measure_G.py key_settled_G.tsv lex_italian.txt 1000 inputs/settled_R5516.txt` gives `RESULT_G.txt`.
+- In `cremona_key_f47/test2_R5522/`: `python measure_H.py lex_italian.txt 1000 inputs/key_H1.tsv inputs/letter_H1.txt` (and with H2) gives `RESULT_H.txt`.
 - The time-stamped manifests hash the files under these names. The plans' own text uses earlier names: `settled.txt` is
   `inputs/settled_R5516.txt`, `decode.py` is `decode_G.py`, and `../freeze/` is `../test1_R5516/`; `decode_G.py` cites the plan as
   `PROTOCOL_T.md`, which is `PROTOCOL_G.md`. The frozen files are left as stamped.

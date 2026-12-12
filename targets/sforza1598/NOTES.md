@@ -47,9 +47,11 @@ Clear or nearly clear leaves, left out: R5481, R5483, R5494, R5525, R5552, R5557
 
 ## Remaining gaps
 All letters unread; no key matched yet. Blocker: none external; work not yet done.
+Family G (catalogue 2634): the key sheet is probably Cremona, Albertoni 97 f. 47 (see "12 Dec 2026" below), but two frozen decoding tests with it missed, so no letter is decoded. Blocker: needs-physical-access (only an 880-px image of f. 47 exists; a better image or the sheet itself is needed to read the signs; the year of the sheet is also open).
 
 ## Escalation
 Not started beyond triage (siblings: cart. 1597 keys; clear passages as cribs).
+Family G: [x] known-keys: the probable sheet Albertoni 97 f. 47 found and tested twice (12 Dec 2026), both tests missed; [ ] a better image of f. 47 not yet seen.
 
 ## 14 Nov 2026: family C (id 2630), first solver pass, no signal
 Nine letters (R5502-R5506, R5514, R5515, R5517, R5518; 12 pages) extracted from the PDFs at native resolution (about 1,750 px wide) to `famC/`
