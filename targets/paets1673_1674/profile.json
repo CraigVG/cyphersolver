@@ -267,6 +267,14 @@
     "cipher_words": 408,
     "holes": 10,
     "read_share": 0.9755,
+    "reading_review": {
+      "grade": "A",
+      "by": "PR review of #1972 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read reading_1673-06-21.md and the translation as Dutch/English sentences: coherent with scattered holes (96-98% of cipher words; holes are marked letters in [ ] and open codes [NNN]). Counts reproduced by replay.py and docs/_replay.py. Spot-checked transcription against NL-HaNA scans 0143R and 0145R (open IIIF); not a full image audit."
+    },
     "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 398 of 408 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
    },
    {
@@ -283,6 +291,14 @@
     "cipher_words": 920,
     "holes": 35,
     "read_share": 0.962,
+    "reading_review": {
+      "grade": "A",
+      "by": "PR review of #1972 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read reading_1674-01-17.md and the translation as Dutch/English sentences: coherent with scattered holes (96-98% of cipher words; holes are marked letters in [ ] and open codes [NNN]). Counts reproduced by replay.py and docs/_replay.py. Spot-checked transcription against NL-HaNA scans 0143R and 0145R (open IIIF); not a full image audit."
+    },
     "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 885 of 920 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
    },
    {
@@ -299,6 +315,14 @@
     "cipher_words": 294,
     "holes": 8,
     "read_share": 0.9728,
+    "reading_review": {
+      "grade": "A",
+      "by": "PR review of #1972 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read reading_1674-12-05.md and the translation as Dutch/English sentences: coherent with scattered holes (96-98% of cipher words; holes are marked letters in [ ] and open codes [NNN]). Counts reproduced by replay.py and docs/_replay.py. Spot-checked transcription against NL-HaNA scans 0143R and 0145R (open IIIF); not a full image audit."
+    },
     "note": "Counted over the reading by the bracket rule: a spelled word from cipher numbers, or a code group, is one cipher word; a word with a letter in [ ] (a slip of the encipherer or a lost digit) or a code without a known value is a hole. 286 of 294 read. Recounted by replay.py (python targets/paets1673_1674/replay.py)."
    }
   ],
