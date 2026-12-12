@@ -16,9 +16,9 @@
    "cleartext_in_document": "mostly clear",
    "plaintext": {
     "location": [
-     "none"
+     "printed edition"
     ],
-    "source": "The edition prints p. 216 with no reading and no note. The p. 192 letter of the same volume has an editors' footnote with its reading and the key (held-out test only)."
+    "source": "The edition prints p. 216 with no reading and no note, but the same volume prints the cover addresses in clear at p. 284 (signora Marianna Simoni, signora Luigia Zappa, signora Caterina Broggi), and these agree with the decode. The p. 192 letter of the same volume has an editors' footnote with its reading and the key (held-out test only)."
    },
    "length": {
     "tokens": 62,
@@ -80,7 +80,7 @@
   "tools": [
    "decode.py (standard library; frozen)",
    "scripts/ledger.py, scripts/align_blind.py, scripts/key_tsv.py, scripts/compare_names.py (standard library)",
-   "census/census.py, census/summarise.py"
+   "research/mazzini_epistolario_census_2026-12/census/census.py, research/mazzini_epistolario_census_2026-12/census/summarise.py"
   ],
   "models": [
    "Claude Opus sub-agents 11 Dec 2026 (exact id not recorded); claude-opus-5-5 for assembly 12 Dec 2026 (effort not exposed)"
@@ -102,7 +102,7 @@
    "technique": [
     "automated search (unspecified)"
    ],
-   "what": "Census of numeric cipher passages in 57 Epistolario volumes (archive.org OCR), method frozen first: 429 unique passages, 253 bare; controls 3/3 (census/).",
+   "what": "Census of numeric cipher passages in 57 Epistolario volumes (archive.org OCR), method frozen first: 429 unique passages, 253 bare; controls 3/3 (research/mazzini_epistolario_census_2026-12/census/).",
    "result": "worked"
   },
   {

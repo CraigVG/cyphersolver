@@ -103,7 +103,8 @@ No human check has been made (HUMAN_CHECK.md not written).
 - 1. 1.13. (p. 216 line 5) - read: 1. 1. 13.; checked: image (second reader), decode; set tight with no space; decodes "c v" where "na" is expected: possibly a mis-set group. Unresolved, kept as a hole.
 - p. 192 doubts (I.16.1 first numeral, "15,16", "1,23", "11" vs II, "20" scratch): read as in heldout/transcription_v65p192.tsv; checked: image (second reader, not blind); all agree with the editors' reading where it decodes.
 
-## Census (census/)
+## Census (moved to research/mazzini_epistolario_census_2026-12/)
+This census is not part of the target. It was moved to `research/mazzini_epistolario_census_2026-12/` (with the stage copies timestamps/s1_freeze and s2_census) by the maintainers; its 20 bare L-band Mazzini passages are leads, not part of this target. Paths below are relative to that folder.
 Automated census of numeric cipher passages in the 57 Epistolario volumes on archive.org (method frozen before download:
 census/DESIGN_v1_0.md, census/census.py, census/summarise.py). Figure of record (automated pass): 476 rows, 429 unique,
 253 BARE (S 156, M 71, L 26), 8 NOTE, 168 INLINE (census/SUMMARY_auto_v1_0.txt). Positive controls 3/3
@@ -127,5 +128,5 @@ Cyphersolver 0 issues and 0 PRs on Mazzini). Gaps: HathiTrust and Google Books p
 
 ## Stamps
 timestamps/<stage>/stamps/ hold each stage's MANIFEST.sha256, RFC 3161 replies (Sectigo: HTTP 200 each time; FreeTSA:
-HTTP 500 each time, so its .tsr files are error bodies) and OpenTimestamps proofs (submitted, pending). stamps/ at the top
+HTTP 500 each time, so its .tsr files were error bodies and were removed by the maintainers) and OpenTimestamps proofs (submitted, pending). stamps/ at the top
 stamps this folder as filed. List in TIMESTAMPS.md.

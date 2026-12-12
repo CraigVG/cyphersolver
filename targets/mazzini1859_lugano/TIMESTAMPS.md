@@ -2,6 +2,8 @@
 
 Each folder under timestamps/ is a byte copy of a stage folder (page images left out; they were never in the manifests), with its stamps/ (MANIFEST.sha256, MANIFEST.tsq, MANIFEST.sectigo.tsr, MANIFEST.freetsa.tsr, MANIFEST.sha256.ots, STAMP_LOG.txt). Every path in each MANIFEST.sha256 resolves inside its stage folder and its hash matches (checked with sha256sum -c before filing). FreeTSA answered HTTP 500 every time, so the .freetsa.tsr files are error bodies, not tokens; Sectigo answered HTTP 200 every time; OpenTimestamps proofs were submitted and are pending Bitcoin confirmation. Verify a Sectigo token with: openssl ts -verify -data stamps/MANIFEST.sha256 -in stamps/MANIFEST.sectigo.tsr -CAfile /etc/ssl/certs/ca-certificates.crt (OK for timestamps/s4_keyfreeze on 12 Dec 2026).
 
+Maintainer note, 12 Dec 2026: the 14 MANIFEST.freetsa.tsr files (HTTP 500 error pages, not tokens) were removed, and the census with the stage copies s1_freeze and s2_census was moved to research/mazzini_epistolario_census_2026-12/. The top-level stamps/MANIFEST.sha256 still lists those files under their old paths, so it no longer verifies as a whole; each stage folder's own MANIFEST.sha256 still verifies where the stage is still here, and for s1_freeze and s2_census in the new folder.
+
 | stage | label | made (UTC) | manifest sha256 |
 |---|---|---|---|
 | s0_kill | R3-019 prior art verdict CLEAR v1.0 | 2026-12-11T19:07:15Z | de19c5e9cb8591cf1c988cb4f65e7e40f74826332a82a33db8b86f491d7eb295 |
