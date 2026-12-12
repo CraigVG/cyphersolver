@@ -156,6 +156,14 @@
     "texts": [
       {
         "doc": "6240",
+        "reading_review": {
+         "grade": "B",
+         "by": "PR review of #2005 (AI agent, for the maintainers); not a person",
+         "date": "2026-12-12",
+         "reader_kind": "model",
+         "independent": true,
+         "note": "Decryption read as Russian sentences; 38/50 words exact and 12 single-cell emendations, all marked; transcription sampled against PDF p. 77, matches except clear heading nr 220 (PR has 226)."
+        },
         "label": "Catalogue 6240 · 1919-12-16 · Georgy Chicherin → Maxim Litvinov (Copenhagen)",
         "state": "read in part",
         "language": "ru",

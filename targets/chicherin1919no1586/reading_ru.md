@@ -4,7 +4,7 @@ Square brackets mark reconstructed words. A question mark inside brackets marks 
 
 ## Clear heading
 
-> oxe de ptg - ss ss nr 226 w/l wds 17/12 2 i 20 - Russian representative Litvinoff Copenhague. Number eighty one stop - 42300 -
+> oxe de ptg - ss ss nr 220 w/l wds 17/12 2 i 20 - Russian representative Litvinoff Copenhague. Number eighty one stop - 42300 -
 
 ## Cipher body
 
