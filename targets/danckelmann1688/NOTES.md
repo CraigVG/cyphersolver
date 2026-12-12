@@ -1,5 +1,9 @@
 # Danckelmann to Bentinck, Cologne, 1/11 October 1688
 
+Status: no write-up
+
+Contributed by minimumnz with OpenAI Codex (GPT-6); the AI use is disclosed in the text of PR #2007.
+
 [Catalogue 4730](https://cyphersolver.com/solve/4730.html) covers only the omission in
 [Nottingham Pw A 351/1–2][351]. **Not solved.** No key, 0/9 groups read, no confirmed nulls.
 
