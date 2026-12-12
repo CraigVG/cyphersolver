@@ -136,6 +136,7 @@ agent, which built none of it, re-checked it and made the corrections recorded b
   after it, so neither the v3 values nor the improved 1758 decode are evidence for it; the 1758 letters are now
   in-sample for key_v3 (387, 530, 543, 345, 159, 119 and 91 were checked against them).
 - What stays open from the pair: see "Remaining gaps" (the groups whose places disagree with their value).
+- Caveat on the count: `reading_fr_v3.md` modernises or supplies 309 words against the key output without a mark (276 modernised or supplied, 33 omitted; Andrew Beling's comment of 12 Dec 2026), so the 92.1% is an upper bound until PR #2014 (a diplomatic reading, 91.8%) is merged; merge this PR before #2014.
 
 ## How the key was built
 1. Each cipher was transcribed twice blind and settled on the image: 1774 222/226 agree; 14 Aug 1165/1187 (0.981);
