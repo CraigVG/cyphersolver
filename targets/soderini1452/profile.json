@@ -133,8 +133,8 @@
  "outcome": {"validation": {"date": "2026-12-11", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 340, "types": 69, "tokens_per_type": 4.93, "score": -2.457, "nulls": {"random keys": {"n": 200, "mean": -4.062, "sd": 0.234, "max": -3.474, "z": 6.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.506, "sd": 0.017, "max": -2.486, "z": 2.9, "p": 0.1429}}, "power": -2.475, "verdict": "weak", "notes": "claimed per-occurrence score -2.457; polyphony 0.0; 13 unread tokens left out; annealer on the real text from random keys reached -2.475"}, 
   "class": "not read",
   "key": "partial",
-  "method": "read with known key",
-  "method_basis": "Gabbrielli's 19th-century table of key 12 (ASF, DECODE R5699), transcribed twice and applied unchanged; a frozen test stamped before decoding passed; the decryption reads as Italian in stretches but 47 of 85 cipher words are holes, so the slip is decoded, not read.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Gabbrielli's 19th-century table of key 12 (ASF, DECODE R5699), transcribed twice, matched to the slip by the filza heading only (no record ties the key to this slip) and applied unchanged; a frozen test stamped before decoding passed; the decryption reads as Italian in stretches but 47 of 85 cipher words are holes, so the slip is decoded, not read.",
   "contribution": [
    "transcription"
   ],
@@ -146,7 +146,11 @@
   "provenance": "contributed",
   "gaps": [
    {
-    "item": "47 holes in 85 cipher words: signs not in Gabbrielli's table (open S five times, a circle on a stem, a q with a slash, a reversed e, a 3 with a tail) and the faint start of lines 2-5; more of Soderini's cipher in filza 22 (only nos. 243-244 are in DECODE) could value the unlisted signs",
+    "item": "The open S (five times) may be the key's Genova sign (an S-like 8, NEW:S8); not assigned before the test and not tested since",
+    "blocker": "workable"
+   },
+   {
+    "item": "Holes from other signs not in Gabbrielli's table (a circle on a stem, a q with a slash, a reversed e, a 3 with a tail) and the faint start of lines 2-5; more of Soderini's cipher in filza 22 (only nos. 243-244 are in DECODE) could value the unlisted signs",
     "blocker": "needs-physical-access"
    },
    {

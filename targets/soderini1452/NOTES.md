@@ -50,7 +50,8 @@ War, the writer holds it certain, must come to these Rivieras (of Genoa); [...] 
 - B and C named some pairs differently where the shapes are close (drt / oasc, six / curl6, inf / oo_amp, cap / n); the settled choices are in `verification/SETTLEMENT.md`.
 
 ## Remaining gaps
-- 47 holes in 85 cipher words; the open S (`NEW:S`, five times), `NEW:phi`, `NEW:qslash`, `NEW:eback`, `NEW:ezh` are not in Gabbrielli's table; the faint start of lines 2-5.
+- 47 holes in 85 cipher words. The open S (`NEW:S`, five times) may be the key's Genova sign (`NEW:S8`): workable, not yet tested.
+- The other signs not in Gabbrielli's table (`NEW:phi`, `NEW:qslash`, `NEW:eback`, `NEW:ezh`) and the faint start of lines 2-5: needs-physical-access (more of Soderini's cipher in filza 22).
 - The role of the words in ordinary letters (cur, solet, et, ne, a) is not shown.
 - Date and sender inferred from the neighbouring letter (Pisa, 14 May 1452) and the key's heading, not from the slip.
 - "vadino a fvoco" (L02): literal ("go up in flames") or the key's cover word Fuoco (Spinetta da Campofregoso); not settled.
