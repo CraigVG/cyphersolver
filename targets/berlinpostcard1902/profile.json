@@ -179,6 +179,14 @@
         "state": "read in part",
         "summary": "The writer asks about a Wannsee card, says he will meet his sweetheart that evening, and asks after the recipient's wife.",
         "read_share": 0.6341463414634146,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2025 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Decryption read as German sentences: asks if the recipient still lives, says no word has come about the Wannsee card, meets his sweetheart that evening, asks after the recipient's wife. 63% of words exact; b/t and d/u split unresolved and marked. Not collated against the card."
+        },
         "cipher_words": 41,
         "holes": 15
       }
