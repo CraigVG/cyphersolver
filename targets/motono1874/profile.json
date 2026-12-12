@@ -170,6 +170,14 @@
     "read_share": 0.667,
     "cipher_words": 24,
     "holes": 8,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1970 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-12",
+     "note": "Checked all 83 figure groups against the Waseda scan i14_a4582 (no mismatch), reran scripts/decode.py (24 words: 16 certain, 5 probable, 3 holes). The text builds one coherent telegram (ship measures, two Armstrong guns, price 110,000 pounds) and the spelled-out ジウイチマン before the figure 110000 supports the row-first order. Grade B: 66.7% sure words, 8 groups read column-first chosen by sense, reading made after the registered test missed, one reader team."
+    },
     "note": "Holes = 3 unread or emended words + 5 probable words (column-first groups or a doubtful spelling), counted as not read."
    }
   ],
