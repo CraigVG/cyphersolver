@@ -8,6 +8,7 @@
 # Transcribed by Craig Vander Galien with Claude Fable 5.2 (11 Dec 2026) from the frames at full size. The eleven
 # code groups were read a second time, blind, by OpenAI GPT-6.2 Sol from the same crop (the same eleven numbers,
 # none marked doubtful), and checked again on the frame by Claude Opus 5.5 when this folder was made (12 Dec 2026).
+# Group 6 is read as 181 here. Krajčovič reads 781. See NOTES.md for the image and code E checks.
 # Conventions: [[...]] = struck out in the draft; / = end of a line of groups; {...} = a note, not in the draft.
 # The code groups are the only enciphered text; everything else is written in clear.
 #

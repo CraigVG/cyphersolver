@@ -282,6 +282,22 @@ def main():
           f"chance {p_all:.1e} (per group: 1/{TOP} for an exact value; for a new value, the share of numbers in no key "
           f"whose bracket admits the piece). Not a calibrated probability.")
 
+    # Compare Krajčovič's sixth group against the same constraints, without fitting any new values.
+    alternate = groups[:5] + [781] + groups[6:]
+    for across in (False, True):
+        n, passed, _, _ = count_splits(keys, alternate, across)
+        print(f"with 781 for 181: {passed} of {n} cuts pass")
+        if passed:
+            failures.append("781 also admits an alignment")
+
+    # AN AE/II/1958, first two cipher lines. These are extracts, not a reading of the telegram.
+    for window in ((705, 560, 866), (658, 340, 767)):
+        values = []
+        for g in window:
+            known = sorted({k[g] for k in keys.values() if g in k})
+            values.append("/".join(known) if known else adds.get(g, ("[…]",))[0])
+        print("AE/II/1958:", *window, "->", *values)
+
     # 3. additions file and decryption file
     for g, piece in zip(groups, cut):
         in_pub = any(g in k for k in keys.values())

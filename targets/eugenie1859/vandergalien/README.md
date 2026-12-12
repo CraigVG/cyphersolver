@@ -1,10 +1,13 @@
 # Code E in 1870: Napoleon III's draft of 2 August 1870 (Craig Vander Galien)
 
-The private code of Napoleon III and the Empress Eugénie in August 1870, which the Emperor's cabinet called "chiffre
-spécial", is code E, the one-part alphabetical book of the 1859 telegrams in this folder. This subfolder holds the
-document that shows it and the seven values it adds to the key. Contributed by Craig Vander Galien, 12 Dec 2026, with
+The 2 August draft fits code E, the one-part alphabetical book of the 1859 telegrams in this folder.
+This alignment supplies seven probable values. Contributed by Craig Vander Galien, 12 Dec 2026, with
 AI tools (see `../NOTES.md`, section "2 August 1870: code E in use in 1870", for the evidence, the limits and the AI
 disclosure).
+
+Jozef Krajčovič published the draft, its groups and their pairing with a clear copy in the same fonds
+in [“Imperial code”, 27 November 2026](https://github.com/kjfriedo/fr-1870-ciphers/blob/a54d513a3f47c61c4e201ec12947c20e499d62ec/README.md#imperial-code-emperor--empress). He reads 781 for the sixth group.
+The contribution here is the identification with code E and the syllable alignment using Bapst’s printed text.
 
 The document: Archives nationales (Paris), Fonds Napoléon, 400AP/68, dossier 3, frames DAFANCH97_MIC018002957-2958.
 The Emperor's draft of a telegram from Metz to the Empress at Saint-Cloud, 2 August 1870, 3.55 p.m., headed twice

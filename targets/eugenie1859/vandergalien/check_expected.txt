@@ -23,6 +23,10 @@ group by group (the passing cut):
 
   in a published key with the needed value: 4 of 11; new values that sort into their place: 7 of 7
   illustration only: eleven numbers drawn independently and uniformly from 1..1396 would agree as well with chance 6.6e-29 (per group: 1/1396 for an exact value; for a new value, the share of numbers in no key whose bracket admits the piece). Not a calibrated probability.
+with 781 for 181: 0 of 27132 cuts pass
+with 781 for 181: 0 of 1144066 cuts pass
+AE/II/1958: 705 560 866 -> lan […] […]
+AE/II/1958: 658 340 767 -> ir […] […]
 
 decryption: ten ir à vi mer ca ti le lan ga ge
 hashes: match

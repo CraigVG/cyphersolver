@@ -301,9 +301,11 @@ was 981 to 381 *do*. The contributor's `check.py` was read, not run; its figures
 Contributed by Craig Vander Galien with AI tools (AI disclosure below). Files: `vandergalien/` (its README lists
 them), the reading `texts/napoleon1870_0802_reading.md` and its translation `texts/napoleon1870_0802_en.md`.
 
-**Result.** The private code of the Emperor and the Empress in August 1870, which the Emperor's cabinet marked
-"chiffre spécial", is code E, the one-part alphabetical book of the 1859 telegrams above. A draft of 2 August 1870
-shows it, and the printed clear text of that draft adds seven values to the key.
+**Result.** The 2 August draft fits the alphabetical code E used in 1859. The alignment gives seven probable values.
+
+Jozef Krajčovič published the draft, its groups and their pairing with a clear copy in the same fonds
+in [“Imperial code”, 27 November 2026](https://github.com/kjfriedo/fr-1870-ciphers/blob/a54d513a3f47c61c4e201ec12947c20e499d62ec/README.md#imperial-code-emperor--empress). He reads 781 for the sixth group.
+The contribution here is the identification with code E and the syllable alignment using Bapst’s printed text.
 
 **The document.** Archives nationales (Paris), Fonds Napoléon, 400AP/68, dossier 3 ("Dépêches diverses, août 1870"),
 day folder "2 Août", microfilm frames DAFANCH97_MIC018002957 and ...2958
@@ -383,22 +385,32 @@ both keys), and the places the other twelve take between known entries give no c
 key attribution is a lead only. More values of code E (the unread groups of the 1859 telegrams, any other 1870
 telegram in this code) are what could test it.
 
-**Credits.** Craig Vander Galien: found the draft, identified the clause as code E, transcribed the groups and
-extended the key (AI-assisted). Germain Bapst (1909): the printed clear text ("key or decipherment used"). George
-Lasry and Jimmy Apples: the code E keys from which the four known values and the brackets come; their credits on this
-target are unchanged, as are Jozef Krajčovič's and Brice Dudout's.
+**A different telegram on 7 August.** [AN AE/II/1958, image 1](https://commons.wikimedia.org/wiki/File:Télégramme,_demeuré_en_partie_chiffré,_de_Napoléon_III_à_l’impératrice_Eugénie_1_-_Archives_Nationales_-_AE-II-1958.jpg) goes from the Emperor at Metz
+to the Empress in Paris. The open item above goes from the Empress to the Emperor and contains neither
+658 nor 705. Krajčovič noted both numbers in AE/II/1958. On the image the first cipher run starts
+`705 560 866` after “4 heures”. On the next line, towards the right, we read `658 340 767`.
+Applying the proposed entries and both published code E tables gives `lan […] […]` and `ir […] […]`.
+Neither table supplies the next two groups in either case. The first sequence does not repeat
+`705 549 552` (*langage*), and 658 does not follow 1255 (*tenir*). The final group 2293 exceeds
+the highest number in the published code E tables. The repetitions alone establish neither the code
+nor the syllables. This is a check on two occurrences only. No reading is claimed for AE/II/1958.
+
+**Credits.** Jozef Krajčovič published the document and the pairing. Craig Vander Galien transcribed the draft,
+identified the clause with code E and proposed the seven values with AI assistance. Germain Bapst printed the
+clear text. George Lasry and Jimmy Apples supplied the keys used for the alignment. The 1859 credits stand.
 
 **AI disclosure.** Claude Fable 5.2 (Anthropic) ran the research lane: it searched the Archives nationales file,
-found and transcribed the draft, made the alignment and searched for prior art. OpenAI GPT-6.2 Sol read the eleven
-groups a second time, blind, and reviewed the result (verdict: vetted, with the limits above). Claude Opus 5.5
+transcribed the draft, made the alignment and searched for prior art. OpenAI GPT-6.2 Sol read the eleven
+groups a second time, blind, and checked the alignment. Claude Opus 5.5
 (Anthropic) made this folder: it checked the groups and the header again on the frames, wrote the check script and
 the replay adapter, redid the prior-art search on 12 Dec 2026 (`vandergalien/PRIOR_ART.md`) and edited this NOTES
-section and `profile.json`. The review is by tools of the contributor's own toolchain and is not claimed as an
+section and `profile.json`. OpenAI Codex checked the two frames against Krajčovič’s readings and tested the two recurrences. The review is by tools of the contributor's own toolchain and is not claimed as an
 independent verification; no `reading_review` is written for the new text. Responsibility rests with Craig Vander
 Galien.
 
 ## Transcription doubts
 
+- 181 or 781 (2 Aug 1870, frame DAFANCH97_MIC018002958, second line, third group) - read: 181 for the alignment; checked: image, decode, transcription; Krajčovič reads 781. The first digit has a short horizontal stroke across a short slant, like the initial 1 of 1352 and the last 1 of 181. The 7s of 785 and 708 have much longer descending strokes. The shape alone leaves room for doubt. Only 181 admits *ca* in *Vi-mer-ca-ti*, between 179 *c* and 195 *cas*. In both keys 781 lies between 780 *men* and 783 *ment*. Replacing 181 with 781 leaves no passing cut.
 - 1265 (2 Aug 1870 draft, AN 400AP/68 frame ...2958, second line of groups, fourth group) - read: 1265 (ti), not 1261; checked: image, decode, transcription; the last figure has the long descending stroke of every 5 in this hand (1255, 658, 1352, 785, 705, 549, 552), a blind second transcription (OpenAI GPT-6.2 Sol) also has 1265, and 1265 = ti is in both published keys where the printed text needs "ti".
-- the other ten groups of the 2 Aug 1870 draft - read: as transcribed; checked: image, decode, transcription; read at full size, the same in the blind second transcription, none marked doubtful by either reader, and each agrees with the printed clear text under code E.
+- the other nine groups of the 2 Aug 1870 draft - read: as transcribed; checked: image, decode, transcription; read at full size, the same in the blind second transcription, none marked doubtful by either reader, and each agrees with the printed clear text under code E.
 - the 1859 telegrams (NAF 11355; summarised here from "Proposed sign corrections from blind shape checks" above, not re-checked by this contribution) - read: as George Lasry's transcription (f. 30r "768", "162z", "565"; f. 9r "?51", "485"); checked: image, decode, transcription (Brice Dudout's blind shape plates 116 and 151; Jimmy Apples' transcription as a third witness); open, awaiting George Lasry's yes or no.
