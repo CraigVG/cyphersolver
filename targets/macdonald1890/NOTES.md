@@ -12,7 +12,7 @@ Five of six cipher words read, one hole (0.833). This meets the short-text floor
 
 **Key recovered from ciphertext-only.** Matthew Brown identified the published Slater codebook and the practice of adding a private number. The missing part was the offset for this dispatch. Trying the offsets and inspecting candidate phrases produced 300. The first word was then reconsidered in that light. The five previously transcribed words suffice for the check.
 
-A separate [Langevin worksheet of 25 June 1879](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008486968) puts *oxygenated* above *on*. The printed rows give 15797 − 15497 = 300 without fitting anything to Bowell. Applying that offset to the four other legible words gives *Elliot*, *Bureau*, *Statistics*, *staff*. See `KEY.md` and `sweep_out.txt` for the arithmetic and the weak frequency ranks.
+Macdonald’s [Langevin worksheet of 25 June 1879](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008486968) (LAC MG 26 A, vol. 226, reel C-1656, p. 97020, image e008486968) puts *oxygenated* above *on*. The printed rows give 15797 − 15497 = 300 without fitting anything to Bowell. Applying that offset to the four other legible words gives *Elliot*, *Bureau*, *Statistics*, *staff*. The [Undeciphered.ca entry for 25 June 1879](https://undeciphered.ca/ciphers/macdonald-langevin-1879-jun25-lac531604/) records this pair. The [4 September 1880 entry](https://undeciphered.ca/ciphers/macdonald-langevin-1880-sep04-lac531612/) records the same addition on pp. 52490–52491 (vol. 127, reel C-1557, images e007946196-v8 and e007946197-v8). See [KEY.md](KEY.md) for the worksheets and `sweep_out.txt` for the weak frequency ranks.
 
 John Joseph McGee was Clerk of the Privy Council ([Civil Service List, 1891](https://www.canadiana.ca/view/oocihm.46483/12)). The instruction could concern the reply. It does not establish a standing office key. A [different cable](https://undeciphered.ca/ciphers/bowell-tupper-1895-dec02/) headed “McGee cipher” uses 2002.
 
@@ -45,7 +45,7 @@ Slater spells the surname *Elliot*. R. R. Elliott of Uxbridge is a strong identi
 
 ## Prior work and credit
 
-Robert Slater supplied the published table. Matthew Brown identified the system and transcribed the telegram in 2021. Jeff Fedor corrected the McGee instruction and traced the Bowell file. Prabal Gupta and Fedor documented the code numbers, earlier worksheets and 1895 parallel on [Undeciphered.ca](https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/). Daniel Bourdeau catalogued 5299. The reproducibility check uses the Cyphersolver English lexicon and Brice Dudout's hill1893 index and corrections. Images courtesy of Library and Archives Canada, Canadiana, and the University of Toronto via the Internet Archive. Craig Vander Galien contributes the offset and reading.
+Robert Slater supplied the published table. Matthew Brown identified the system and transcribed the telegram in 2021. Jeff Fedor corrected the McGee instruction and traced the Bowell file. Prabal Gupta documented and verified the two Langevin worksheets. His [Bowell entry](https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/) gives the code numbers and the 1895 parallel. Daniel Bourdeau catalogued 5299. The reproducibility check uses the Cyphersolver English lexicon and Brice Dudout's hill1893 index and corrections. Images courtesy of Library and Archives Canada, Canadiana, and the University of Toronto via the Internet Archive. Craig Vander Galien contributes the offset and reading.
 
 ## AI disclosure
 

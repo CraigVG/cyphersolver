@@ -170,7 +170,7 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The codebook was known (Matthew Brown, 2021). The private offset was recovered from ciphertext by trying all 25,000 shifts and inspecting the outputs. An earlier Langevin worksheet independently confirms the arithmetic.",
-  "key_evidence": "Macdonald's coding worksheet of 25 June 1879 (LAC MG 26 A vol. 226 p. 97020, image e008486968) has 'oxygenated' written over 'on': the same code word and plain word, 300 apart. The 1890–91 sources support R. R. Elliott as the likely referent (NOTES.md).",
+  "key_evidence": "Macdonald to Langevin, 25 June 1879, coding worksheet (LAC MG 26 A, vol. 226, C-1656, p. 97020, e008486968). It puts oxygenated (15797) over on (15497), the same pair as in the Bowell wire, fixing +300. Macdonald's worksheet for Langevin of 4 September 1880 also adds 300 (vol. 127, C-1557, pp. 52490–52491, e007946196-v8 and e007946197-v8). See KEY.md for Prabal Gupta's two entries.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -208,7 +208,7 @@
     "who": "prabal",
     "role": "pointer",
     "date": "2026-11",
-    "note": "Undeciphered.ca entry: the six Slater numbers, the 1879 and 1880 worksheets at +300, the 1895 'McGee cipher' cable, the incoming-correspondence reference (with Jeff Fedor's corrections, issues #6 and #10).",
+    "note": "Prabal Gupta documented and verified the two Langevin +300 worksheets in separate entries on Undeciphered.ca (links in KEY.md). The Bowell entry records the Slater numbers and 1895 parallel. Jeff Fedor corrected the McGee instruction and traced the incoming file (issues #6 and #10).",
     "source": "https://undeciphered.ca/ciphers/macdonald-1890-07-21-lac559036/"
    },
    {

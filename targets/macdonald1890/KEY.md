@@ -25,10 +25,15 @@ the book's list of surnames, which is how a name could be sent as a code word.
 1. *The code words.* Trying all 25,000 numbers on the code words and reading the outputs, 300 gave connected English among the candidates inspected. For five words this is weak as a statistic: `sweep.py` prints the ranks (2nd of the
    67 numbers of Matthew Brown's list that have a word for all five; 351st of some 20,000 by lexicon counts alone,
    because one word is a surname and the others are not common).
-2. *Macdonald's own worksheets.* His coding worksheet for a telegram to Langevin "Sent 25 June" 1879 (LAC MG 26 A
-   vol. 226 p. 97020, image e008486968) adds 300 and has "oxygenated" written over "on": the same code word and the
-   same plain word as here. A second worksheet, of 4 September 1880, adds 300 throughout. Both are on
-   Undeciphered.ca.
+2. *Macdonald to Langevin.* Two contemporary worksheets show this addition. Prabal Gupta documented and verified
+   them in separate entries on Undeciphered.ca.
+   - [25 June 1879](https://undeciphered.ca/ciphers/macdonald-langevin-1879-jun25-lac531604/), LAC MG 26 A, vol. 226, reel C-1656,
+     p. 97020 ([e008486968](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e008486968)). In “in full on receipt”,
+     *oxygenated* stands above *on*. The difference is 15797 − 15497 = 300, the same pair as in the Bowell wire.
+   - [4 September 1880](https://undeciphered.ca/ciphers/macdonald-langevin-1880-sep04-lac531612/), LAC MG 26 A, vol. 127, reel C-1557,
+     p. 52490 ([e007946196-v8](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e007946196-v8)) and
+     p. 52491 ([e007946197-v8](https://central.bac-lac.gc.ca/.item/?app=fonandcol&op=img&id=e007946197-v8)). Gupta records the
+     arithmetic, including *cash* 03656 + 300 = 03956 *charity*.
 3. *Limit.* The instruction “Use McGee['s] cypher” does not state a number. It might concern a reply. The 1895 McGee cable uses another offset.
 
 **Files.** `key.tsv` (the six rows, with the archive.org leaves); `sweep.py` and `sweep_out.txt` (the ranks);
