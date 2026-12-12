@@ -263,6 +263,14 @@
         "holes": 24,
         "read_share": 0.789474,
         "summary": "Hyde suggests that counsel raise a possible Spanish cession to France while arguing for French trading rights in Louisiana.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2011 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Rechecked: profile/terms/gate clean; replay 93/104 words and 150/153 units; 169 groups, 153 validated tokens recounted; reading is French and consistent with the stated contemporary decipherment; prior art re-searched, none found; images not opened. Grade is from the files only; no sign check against the film."
+        },
         "note": "Cipher passage only. Word count includes conservative allowances for the turn and the tail of unknown extent. The clear text and enclosures do not enter the share."
       }
     ],
