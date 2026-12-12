@@ -1,6 +1,42 @@
 [
  {
   "author": {
+   "id": "MDQ6VXNlcjM5NDUyOTQ=",
+   "is_bot": false,
+   "login": "CraigVG",
+   "name": "Craig Vander Galien"
+  },
+  "number": 2057,
+  "title": "Read in part: two passages on the Munich postcard to Vera Dosch, 1914 (5475)",
+  "updatedAt": "2026-12-12T18:51:13Z",
+  "url": "https://github.com/dbourdeau/cyphersolver/pull/2057"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM5NDUyOTQ=",
+   "is_bot": false,
+   "login": "CraigVG",
+   "name": "Craig Vander Galien"
+  },
+  "number": 2056,
+  "title": "Recover the vowel-first greeting on the Schnaitheim postcard to Grethe Färber, 1902 (5473)",
+  "updatedAt": "2026-12-12T18:51:12Z",
+  "url": "https://github.com/dbourdeau/cyphersolver/pull/2056"
+ },
+ {
+  "author": {
+   "id": "MDQ6VXNlcjM5NDUyOTQ=",
+   "is_bot": false,
+   "login": "CraigVG",
+   "name": "Craig Vander Galien"
+  },
+  "number": 2054,
+  "title": "Follow-up to the 12 December merge reviews: PEREKOP search, TRUD replay and source notes",
+  "updatedAt": "2026-12-12T18:45:29Z",
+  "url": "https://github.com/dbourdeau/cyphersolver/pull/2054"
+ },
+ {
+  "author": {
    "id": "MDQ6VXNlcjExMzQ1ODA=",
    "is_bot": false,
    "login": "minimumnz",
@@ -8,7 +44,7 @@
   },
   "number": 2047,
   "title": "Sánchez 1522 · Venetian jewels and a court-copy comparison across five dispatches",
-  "updatedAt": "2026-12-12T16:36:50Z",
+  "updatedAt": "2026-12-12T19:08:25Z",
   "url": "https://github.com/dbourdeau/cyphersolver/pull/2047"
  },
  {
@@ -20,7 +56,7 @@
   },
   "number": 2046,
   "title": "Hautefort #2839 · Restore the glossed passages on ff. 160v–161r and compare the Glandaige accounts",
-  "updatedAt": "2026-12-12T17:21:02Z",
+  "updatedAt": "2026-12-12T18:36:00Z",
   "url": "https://github.com/dbourdeau/cyphersolver/pull/2046"
  },
  {
@@ -157,18 +193,6 @@
  },
  {
   "author": {
-   "id": "MDQ6VXNlcjExMzQ1ODA=",
-   "is_bot": false,
-   "login": "minimumnz",
-   "name": ""
-  },
-  "number": 2024,
-  "title": "Seure 1558: compare all 27 damaged positions and test N at 82L row 12",
-  "updatedAt": "2026-12-12T12:22:28Z",
-  "url": "https://github.com/dbourdeau/cyphersolver/pull/2024"
- },
- {
-  "author": {
    "id": "U_kgDOD6cgkQ",
    "is_bot": false,
    "login": "ajbeling",
@@ -236,7 +260,7 @@
   },
   "number": 2002,
   "title": "marburg1635: lines 1-7 read from a period decipherment of a second copy (HStAM 4 d Nr. 1218, image 0248; DECODE R4536); five key values corrected",
-  "updatedAt": "2026-12-12T15:10:52Z",
+  "updatedAt": "2026-12-12T17:24:37Z",
   "url": "https://github.com/dbourdeau/cyphersolver/pull/2002"
  },
  {
@@ -253,30 +277,6 @@
  },
  {
   "author": {
-   "id": "MDQ6VXNlcjM5NDUyOTQ=",
-   "is_bot": false,
-   "login": "CraigVG",
-   "name": "Craig Vander Galien"
-  },
-  "number": 1997,
-  "title": "macdonald1891_vanhorne: Macdonald to Van Horne, 2 February 1891, read at Slater -1002",
-  "updatedAt": "2026-12-12T05:35:33Z",
-  "url": "https://github.com/dbourdeau/cyphersolver/pull/1997"
- },
- {
-  "author": {
-   "id": "MDQ6VXNlcjM5NDUyOTQ=",
-   "is_bot": false,
-   "login": "CraigVG",
-   "name": "Craig Vander Galien"
-  },
-  "number": 1996,
-  "title": "macdonald1891_scarth: Macdonald to Scarth, 7 February 1891, read at Slater -3449",
-  "updatedAt": "2026-12-12T05:35:33Z",
-  "url": "https://github.com/dbourdeau/cyphersolver/pull/1996"
- },
- {
-  "author": {
    "id": "MDQ6VXNlcjExMzQ1ODA=",
    "is_bot": false,
    "login": "minimumnz",
@@ -284,20 +284,8 @@
   },
   "number": 1986,
   "title": "Castillo #4375 · Check the price and capacity from repeated signs alone",
-  "updatedAt": "2026-12-12T16:50:58Z",
+  "updatedAt": "2026-12-12T18:53:42Z",
   "url": "https://github.com/dbourdeau/cyphersolver/pull/1986"
- },
- {
-  "author": {
-   "id": "MDQ6VXNlcjM5NDUyOTQ=",
-   "is_bot": false,
-   "login": "CraigVG",
-   "name": "Craig Vander Galien"
-  },
-  "number": 1984,
-  "title": "macdonald1890_caron: Macdonald to Caron, probably 21 July 1890, nine of eleven code words read (Slater + 1021)",
-  "updatedAt": "2026-12-12T04:59:47Z",
-  "url": "https://github.com/dbourdeau/cyphersolver/pull/1984"
  },
  {
   "author": {
@@ -356,7 +344,19 @@
   },
   "number": 1969,
   "title": "Review round 11 Dec 2026: write-ups of the merged targets (29 pages)",
-  "updatedAt": "2026-12-12T17:06:57Z",
+  "updatedAt": "2026-12-12T17:58:22Z",
   "url": "https://github.com/dbourdeau/cyphersolver/pull/1969"
+ },
+ {
+  "author": {
+   "id": "U_kgDOD6cgkQ",
+   "is_bot": false,
+   "login": "ajbeling",
+   "name": ""
+  },
+  "number": 1967,
+  "title": "sanguszkowna1790 (catalogue 446): letter in an invented sign alphabet, Polish; the registered tests missed, and a key built after them decodes the cipher, whose Polish reads in part (106 of 141 cipher words); in progress",
+  "updatedAt": "2026-12-12T17:24:33Z",
+  "url": "https://github.com/dbourdeau/cyphersolver/pull/1967"
  }
 ]
