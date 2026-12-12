@@ -4,4 +4,4 @@ Translation of 6398_reading.md (catalogue 6398, disp. 49166, 26 Oct 1920). Squar
 
 ## Translation
 
-For Lieutenant […] […][go]. Requested […] 2 ode[…] by courier before […] November Stans[…]ki. Suspend return [until] the […]ing of a telegram with […]ją concerning the second offer.
+For Lieutenant […] […][go]. Requested […] 2 ode[…] by courier before […] November Stans[…]ki. Suspend return [until] the arrival of a telegram with […]ją concerning the second offer.

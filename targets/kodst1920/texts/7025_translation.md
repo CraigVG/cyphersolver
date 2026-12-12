@@ -4,4 +4,4 @@ Translation of 7025_reading.md (catalogue 7025, disp. 26246, 24 Jun 1920). Squar
 
 ## Translation
 
-[It is necessary] to […łać] news [as] often as possible on the [internal] […] in Russia. All […]i will be [covered]. Begin dispatch immediately. […] and […]ysta[ć] every […] […] examination of [arrivals] from […].
+[It is necessary] to […łać] news [as] often as possible on the [internal] […] in Russia. All […]i will be [covered]. Begin dispatch immediately. […] and […]ysta[ć] every […] […] examination of [arrivals] from Moscow.

@@ -4,4 +4,4 @@ Translation of 6744_reading.md (catalogue 6744, Ew/6 1355, 22 Jan 1920). Square 
 
 ## Translation
 
-Verify whether the Latvian […] […] delegation has […] from Riga to […], [and whether] the [delegation], [besides] the matter of […] of prisoners, is to […] conduct peace negotiations. […] […] in the [last] cipher telegrams […] […].
+Verify whether the Latvian […] […] delegation has […] from Riga to Moscow, [and whether] the [delegation], [besides] the matter of […] of prisoners, is to […] conduct peace negotiations. […] […] in the [last] cipher telegrams […] […].

@@ -2,4 +2,4 @@
 
 ## Reading
 
-Dla porucznika […] […][go]. Żądane […] 2 ode[…] kurjerem przed […] listopada Stans[…]ki. Powrot wstrzymać [do] […]ia depeszy z […]ją co do oferty drugaiej
+Dla porucznika […] […][go]. Żądane […] 2 ode[…] kurjerem przed […] listopada Stans[…]ki. Powrot wstrzymać [do] nadejścia depeszy z […]ją co do oferty drugaiej

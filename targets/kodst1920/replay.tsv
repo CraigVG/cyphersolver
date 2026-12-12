@@ -296,7 +296,7 @@ line	cipher	key_output	reading	class
 6742	4282	{4282}	#	no-value
 6742	1171	{1171}	#	no-value
 6744	8626	{8626}	#	no-value
-6744	2921	{2921}	#	no-value
+6744	2921	moskw	Moskw[y]	marked
 6744	2717	ot	#	unread
 6744	3296	{3296}	#	no-value
 6744	7868	czerwon	#	unread
@@ -1448,7 +1448,7 @@ line	cipher	key_output	reading	class
 7025	2696	{2696}	#	no-value
 7025	6129	{6129}	#	no-value
 7025	5239	{5239}	#	no-value
-7025	2921	{2921}	#	no-value
+7025	2921	moskw	Moskw[y]	marked
 6323	3554	{3554}	#	no-value
 6323	5153	{5153}	#	no-value
 6323	6122 0429 3453	po{0429}ając	Po[czyn]ając	marked
@@ -1890,7 +1890,6 @@ line	cipher	key_output	reading	class
 6398	0849	{0849}	#	no-value
 6398			#	added
 6398	8260	{8260}	#	no-value
-6398	6198	{6198}	#	no-value
 6398	5943	{5943}	#	no-value
 6417	9938	{9938}	#	no-value
 6417	7003	{7003}	#	no-value
@@ -1901,7 +1900,6 @@ line	cipher	key_output	reading	class
 6417	0950	{0950}	#	no-value
 6417	9381	{9381}	#	no-value
 6417	8402	{8402}	#	no-value
-6417	6198	{6198}	#	no-value
 6417	6665	{6665}	#	no-value
 6417	2867	{2867}	#	no-value
 6417	6810	{6810}	#	no-value
@@ -2181,7 +2179,7 @@ line	cipher	key_output	reading	class
 6684	7311	{7311}	#	no-value
 6684	0339	{0339}	#	no-value
 6684	1093	{1093}	#	no-value
-6684	2921	{2921}	#	no-value
+6684	2921	moskw	Moskw[y]	marked
 6685	933?	{933?}	#	no-value
 6685	0736	{0736}	#	no-value
 6685	1037	{1037}	#	no-value
@@ -3040,3 +3038,96 @@ line	cipher	key_output	reading	class
 7162	3095	{3095}	#	no-value
 7162	5353	budżet	#	unread
 7162	9?63	{9?63}	#	no-value
+6400	2838	należ	[Należy]	marked
+6400	8056	przed	[przed]	marked
+6400	8056 4850	przed{4850}	[rządem]	marked
+6400	3782 2176	rumuńsk{2176}	[rumuńskim]	marked
+6400	7069	armj	arm[ji]	marked
+6400	1229 5716	ukraińe	[ukraińskiej]	marked
+6400	3371	{3371}	#	no-value
+6400	5386	{5386}	#	no-value
+6400	7109	syjs	#	unread
+6400	4335	{4335}	#	no-value
+6400	6089	{6089}	#	no-value
+6400	2405	{2405}	#	no-value
+6400	4171	{4171}	#	no-value
+6400	6716	{6716}	#	no-value
+6400	5592	{5592}	#	no-value
+6400	7877	{7877}	#	no-value
+6400	1317	{1317}	#	no-value
+6400	2867	{2867}	#	no-value
+6400	1465	{1465}	#	no-value
+6400	2303	dostarcz	#	unread
+6400	3649	{3649}	#	no-value
+6400	0367	{0367}	#	no-value
+6400	4198 7335	armi	[armii]	marked
+6400	9915	{9915}	#	no-value
+6400	0165	{0165}	#	no-value
+6400	4819	{4819}	#	no-value
+6400	8749	{8749}	#	no-value
+6406	4434	{4434}	#	no-value
+6406	3757	{3757}	#	no-value
+6406	8838	{8838}	#	no-value
+6406	5399	{5399}	#	no-value
+6406	3663	{3663}	#	no-value
+6406	3042	{3042}	#	no-value
+6406	4161	służb	#	unread
+6548	3544	{3544}	#	no-value
+6548	7599	lu	#	unread
+6548	5351	{5351}	#	no-value
+6548	9096	wszelk	wszelk[ie]	marked
+6548	3112	{3112}	#	no-value
+6548	7045 0108	tamtj	[tamtej]	marked
+6548	9425	{9425}	#	no-value
+6548	5477	{5477}	#	no-value
+6548	6593	{6593}	#	no-value
+6548	3817	{3817}	#	no-value
+6548	0668	{0668}	#	no-value
+6651	1173	niezb	#	unread
+6651	5239	{5239}	#	no-value
+6651	3757	{3757}	#	no-value
+6651	0048	{0048}	#	no-value
+6651	3949	{3949}	#	no-value
+6651	9994	{9994}	#	no-value
+6651	7540	{7540}	#	no-value
+6651	4270	{4270}	#	no-value
+6651	9567	fabry	#	unread
+6651	6667	{6667}	#	no-value
+6651	1137	{1137}	#	no-value
+6651	9047	strzelc	#	unread
+6651	9061 8968	finlandski	finlandski[ego]	marked
+6651	8564 5918	jakem	jak[i]em	marked
+6661	7629	{7629}	#	no-value
+6661	4697	{4697}	#	no-value
+6661	8049	{8049}	#	no-value
+6661	5396	{5396}	#	no-value
+6661	4161	służb	#	unread
+6661	0923	{0923}	#	no-value
+6680	1064 9243 1938	wyra{1938}	[Wyraża]	marked
+6680	1738	{1738}	#	no-value
+6680	6226	{6226}	#	no-value
+6680	9627	{9627}	#	no-value
+6680	9434	{9434}	#	no-value
+6680	5532	{5532}	#	no-value
+6680	4780	{4780}	#	no-value
+6680	2867	{2867}	#	no-value
+6680	9188	{9188}	#	no-value
+6680	3133	{3133}	#	no-value
+7060	0782 8968	ukraiński	Ukraiński[ego]	marked
+7060	2804	{2804}	#	no-value
+7060	6198	nadejśc	#	unread
+7060	7518	operac	#	unread
+6371	7236	{7236}	#	no-value
+6371	8284	{8284}	#	no-value
+6371	0510	{0510}	#	no-value
+6371	4965	{4965}	#	no-value
+6371	9367	{9367}	#	no-value
+6371	9567	fabry	#	unread
+6371	4098	{4098}	#	no-value
+6371	6109	{6109}	#	no-value
+6371	8729	{8729}	#	no-value
+6371	8071	{8071}	#	no-value
+6371	9501	{9501}	#	no-value
+6371	2889	{2889}	#	no-value
+6371	5073	{5073}	#	no-value
+6371	3163	{3163}	#	no-value
