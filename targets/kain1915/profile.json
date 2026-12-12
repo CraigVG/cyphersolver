@@ -262,7 +262,15 @@
     "state": "read in part",
     "read_share": 0.667,
     "cipher_words": 27,
-    "holes": 9
+    "holes": 9,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2000 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-12",
+     "note": "Re-ran the shipped polysolve.py/pipeline.py with a different German 4-gram model (lang/de-gutenberg) and seed: same 23-cell key; reading is German sentences; 147 tokens/21 types and validation pass reproduced; 18/27 words sure, post-run edits to cells 15 and 18 declared."
+    }
    }
   ],
   "key_file": "key.tsv",
