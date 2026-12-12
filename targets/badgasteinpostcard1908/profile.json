@@ -175,6 +175,14 @@
         "state": "read in part",
         "summary": "The writer hopes for a reply, asks whether the last letter offended Anny and asks her not to be cross about this card.",
         "read_share": 0.8095238095238095,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2026 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Decryption read as German sentences: hopes for an answer, did not know she was also stubborn, thought only Klara was, asks whether the last letter offended her, asks her not to be cross about the card. Opening sentence unclear (sehr?/hier? mismatch) and anders, ich, sein rest on marked emendations. Not collated against the card."
+        },
         "cipher_words": 21,
         "holes": 4
       }
