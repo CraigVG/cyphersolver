@@ -20,7 +20,7 @@
 18	5491	9704	,
 19	2663	2883	[no value]
 20	3816	3548	[no value]
-21	7834	1537	[no value]
+21	7834	1537	any
 22	4624	7827	ch
 23	9511	0944	oficerów
 24	8595	5909	niemieck
@@ -30,4 +30,4 @@
 28	2383	2353	powyższ
 29	8470	5716	e
 30	6298	8205	wiadomości
-# run: z|powołan|^7|iem|się|na|depesz|ę|z|14|września|nr|10|56|donieść|nazwisk|a|,|[no value]|[no value]|[no value]|ch|oficerów|niemieck|ch|i|źródło|powyższ|e|wiadomości
+# run: z|powołan|^7|iem|się|na|depesz|ę|z|14|września|nr|10|56|donieść|nazwisk|a|,|[no value]|[no value]|any|ch|oficerów|niemieck|ch|i|źródło|powyższ|e|wiadomości

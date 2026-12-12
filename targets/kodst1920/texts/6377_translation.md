@@ -4,4 +4,4 @@ Translation of 6377_reading.md (catalogue 6377, disp. 48433, 26 Oct 1920). Squar
 
 ## Translation
 
-Provide […] and wy[…]ujące information about the […]i and [previous] […]i of the officer of the Russian […]ki, […]iego de Bondy, who most recently, until 8 [October], [remained] on the […]ie of Wran[…]a [as] […]tor of the diving-[…]kowej […]ji and who [applied] to [join] […] […][ki] […][j].
+Provide […] and wy[…]ujące information about the […]i and [previous] […]i of the officer of the Russian […]ki, […]iego de Bondy, who most recently, until 8 [October], [remained] in the service of Wran[…]a [as] […]tor of the diving-[…]kowej […]ji and who [applied] to [join] […] […][ki] […][j].

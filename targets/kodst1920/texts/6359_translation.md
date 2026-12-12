@@ -4,4 +4,4 @@ Translation of 6359_reading.md (catalogue 6359, disp. 54587, 29 Nov 1920). Squar
 
 ## Translation
 
-In reply to [your] […] 8/a. In addition to the […] difficulties, stress also the […]o of [possible] [armed] clashes of [mixed…] […yjnych] forces with the troops of Żeli[…] […]go. […]o […] may […] an understanding with Wiln[o].
+In reply to [your] […] 8/a. In addition to the […] difficulties, stress also the […]o of [possible] [armed] clashes of [mixed…] […yjnych] forces with the troops of Żelig[…]go. […]o […] may […] an understanding with Wiln[o].

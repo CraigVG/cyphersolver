@@ -4,4 +4,4 @@ Translation of 6265_reading.md (catalogue 6265, disp. 51284, 12 Nov 1920). Squar
 
 ## Translation
 
-In reply to no. [108]. For Wit[…]ga. [Major] Schaet[…]l […] […], Jagodzinski arrived. Do not suspend work. [You] may […], try to […]ić po[…], […]e […]o possibilities […] […] […] through […]. […] [communication] with [Riga]. […] for November and detailed instructions sent by courier.
+In reply to no. [108]. For Wit[…]ga. [Major] Schaetzel […] […], Jagodzinski arrived. Do not suspend work. [You] may […], try to […]ić po[…], […]e […]o possibilities […] […] […] through […]. […] [communication] with [Riga]. […] for November and detailed instructions sent by courier.
