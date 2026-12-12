@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "target": "munichpostcard1914",
+  "title": "Postcard to Vera Dosch, Munich, 9 June 1914 (catalogue 5475)",
+  "documents": [
+    {
+      "id": "1914-06-09",
+      "shelfmark": "Tobias Schrödel collection, HCPortal cryptogram 1080",
+      "date": "1914-06-09",
+      "year": 1914,
+      "country": "Germany",
+      "language": "German",
+      "pages": 1,
+      "route": "Munich to Switzerland, canton of Bern",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 527,
+        "distinct": 25,
+        "unit": "symbols",
+        "measured": true,
+        "file": "validation.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3301/cpc_1914-06-09_DE_Munchen_CH_Bern__adr.jpg",
+        "image_quality": "fair",
+        "notes": "Length counts the first column of validation.tsv. The alternative first copy is retained in initial.txt."
+      },
+      "read": "read in part"
+    }
+  ],
+  "system": {
+    "types": [
+      "other"
+    ],
+    "summary": "German substitution using numerals, arithmetic marks and letter forms with several unresolved distinctions.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "before attempt",
+      "used": true,
+      "where": "JOPPA5's partial key and fragments were used. Priority for the added words is open. https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md See PRIOR_ART.md. Live DECODE requires login."
+    },
+    "inputs": [
+      "images",
+      "published key",
+      "published reading",
+      "crib"
+    ],
+    "attack": "published key",
+    "human_role": "OpenAI GPT-6.3 Astra knew of SAMSTAG when copying the Munich card and used JOPPA5's table and fragments before proposing EINZUG and HERZNEUROSE. Anthropic Claude Opus 5.5 copied a sample separately, checked the disputed passages on the scan and checked the newspaper. OpenAI Codex checked the scan, transcribed the surviving edge and prepared the files. No human collation or separate recovery of the original key is claimed.",
+    "models": [
+      "OpenAI GPT-6.3 Astra",
+      "Anthropic Claude Opus 5.5",
+      "OpenAI Codex"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Copied all 18 rows knowing the SAMSTAG clue. Rechecked the lambda at the start of row 16 and added the clipped margin separately.",
+      "result": "partial"
+    },
+    {
+      "kind": "key from source",
+      "what": "JOPPA5's published partial table for this card was applied to a fresh copy and extended by comparison of recurring words.",
+      "result": "worked"
+    },
+    {
+      "kind": "reading",
+      "what": "Tried values from rows 1–10 in the two passages. The oval alternates between l and z. The role of the upright in Leite remains editorial. The other lines are left unread.",
+      "result": "partial"
+    },
+    {
+      "kind": "verification",
+      "what": "Die Presse of 9 June 1914, p. 1, reports the ducal arrival on the preceding Saturday.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 504 tokens, 20 types, de-modern order 4: reading -3.112 per letter; random keys -6.401 (z 6.9); key annealed onto shuffled ciphertext best -4.263 (mean -4.389, z 8.9); annealer on the real text -3.099. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-12",
+      "model": "de-modern",
+      "file": "validation.tsv",
+      "tokens": 504,
+      "types": 20,
+      "tokens_per_type": 25.2,
+      "score": -3.112,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.401,
+          "sd": 0.477,
+          "max": -5.226,
+          "z": 6.9,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -4.389,
+          "sd": 0.143,
+          "max": -4.263,
+          "z": 8.9,
+          "p": 0.1429
+        }
+      },
+      "power": -3.099,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -3.112; polyphony 0.0; 23 unread tokens left out; annealer on the real text from random keys reached -3.099"
+    },
+    "class": "read in part",
+    "method": "read with known key",
+    "method_basis": "JOPPA5's published partial table for this card was applied to a fresh copy and extended by comparison of recurring words.",
+    "contribution": [
+      "transcription",
+      "key extended or corrected",
+      "decipherment with ambiguous key"
+    ],
+    "key": "partial",
+    "verification": [
+      "historical consistency",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Extended the reading of two passages using AI tools."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "note": "JOPPA5 hcp-1080. Partial key and fragments, including SAMSTAG credited there to an earlier GPT run.",
+        "source": "https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1080/NOTES.md"
+      }
+    ],
+    "key_file": "key.json",
+    "gaps": [
+      {
+        "item": "Rows 1–10 and the words around the arrival",
+        "blocker": "no-key-material",
+        "detail": "JOPPA5's partial key gives fragments, but does not distinguish the recurring 3, 7, 9, stroke and oval forms consistently. No complete key or parallel text surfaced."
+      },
+      {
+        "item": "Rows 13–14 and the end of 16 through 18",
+        "blocker": "illegible",
+        "detail": "Superposed postmark, printed rule, descenders and crowded ends leave several groups inseparable. The earlier fragments do not settle the intervening text."
+      },
+      {
+        "item": "Alternate values and the d in Leide",
+        "blocker": "no-key-material",
+        "detail": "The sign comparisons support the readings, but no separate table or parallel copy resolves these choices."
+      },
+      {
+        "item": "Lower edge",
+        "blocker": "needs-physical-access",
+        "detail": "The imprint and cropped edge remove parts of the line. Another image of the original could establish its extent."
+      }
+    ],
+    "fraction_read": 0.07079646017699115,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "reading.md, double-bracket cipher spans only. Each bracketed word or single gap is one hole. Numbered gaps count by size.",
+    "texts": [
+      {
+        "doc": "1914-06-09",
+        "label": "Postcard to Vera Dosch, Munich, 9 June 1914 (catalogue 5475)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "The writer describes seeing the Brunswick family's arrival and appears to mention suffering for years from Herzneurose. Only two passages are given.",
+        "read_share": 0.07079646017699115,
+        "cipher_markup": "⟦⟧",
+        "cipher_words": 113,
+        "holes": 105,
+        "note": "Only two passages. Unread groups, alternate values, the doubtful pronoun and the repair in Leide all count as holes. The clipped margin has unknown extent and counts once."
+      }
+    ],
+    "first_break": false
+  }
+}

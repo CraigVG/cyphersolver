@@ -1,0 +1,13 @@
+{
+  "source": "Tomáš Pavuk (JOPPA5/hcsolve), hcp-1080, partial key and fragments. One comparison value per shape.",
+  "literal": {
+    "x": "e", ":": "i", "+": "a", "-": "o", "*": "u",
+    "B": "ü", "U": "ä", "O": "ö", "n": "n", "h": "r",
+    "8": "h", "5": "s", "6": "b", "l": "t", "1": "d",
+    "0": "l", "9": "g", "2": "v", "3": "m", "7": "f",
+    "4": null, "W": null, "T": null, "E": null, "?": null
+  },
+  "alternatives": {"0": ["z"], "2": ["n"], "3": ["w"], "l": ["c"]},
+  "convention": "i/j share a sign. The d of Lei[d]e is editorial, not another entry for l.",
+  "grades": "I for inferred values in the two passages. M for competing values, ambiguous signs and editorial changes. Outside these passages this is mechanical output only."
+}
