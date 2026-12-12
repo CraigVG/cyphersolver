@@ -175,6 +175,14 @@
         "cipher_words": 34,
         "holes": 5,
         "read_share": 0.8529,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #1975 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "Read the decryption as German sentences from the committed transcription and checked the signs against the 1600 px picture side; 29 of 34 words under the key as stated, three a/o words and [Uhr] need context."
+        },
         "note": "Measured over the 34 cipher words of the message by the bracket rule: [Uhr] (context), […] (not read), and Nachmittag[s], be[s]ten, Ha[s]t (second listed reading of a doubtful a/o sign) are holes. Initials not counted."
       }
     ],
