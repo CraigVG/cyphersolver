@@ -10,7 +10,7 @@
    "date": "1876-09-02",
    "country": "France",
    "language": "French",
-   "cleartext_in_document": "none",
+   "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
      "none"
@@ -18,8 +18,8 @@
     "source": "No clear copy of the notice is known."
    },
    "length": {
-    "tokens": 64,
-    "distinct": 18,
+    "tokens": 63,
+    "distinct": 17,
     "unit": "symbols",
     "measured": true,
     "file": "notices/5614/transcription.txt"
@@ -28,7 +28,7 @@
     "by": "llm from images",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1876/18760902-436.jpg",
     "image_quality": "good",
-    "notes": "BnF Gallica, crop by Didier Müller. The large 4 at the left is a display figure spanning two lines; with the 36 that follows it gives the rubric 436 under which the notice is catalogued, and it is the first sign of the text (e). The printed spaces do not mark letters or words: 8703 0149 runs 8, 70, 30, 1, 4, 9. The 3 printed alone before 76 is marked as a clear numeral (the price, 3 francs); under the table it would be c. Line ends after 90 and 14 are joined."
+    "notes": "BnF Gallica, crop by Didier Müller. The large 4 at the left is a display figure spanning two lines; with the 36 that follows it gives the rubric 436 under which the notice is catalogued, and it is the first sign of the text (e). The printed spaces do not mark letters or words: 8703 0149 runs 8, 70, 30, 1, 4, 9. The 3 before 76 and the 50 before 70 are clear numerals. For envoyer, 36 and 30 remain open. The replay takes 36. Line ends after 90 and 14 are joined."
    },
    "read": "read in part"
   }
@@ -42,7 +42,7 @@
   "digit_groups": {
    "separation": "spaces"
   },
-  "distinct_symbols": 18,
+  "distinct_symbols": 17,
   "diacritics": {
    "used": false
   },
@@ -82,7 +82,7 @@
    "docs/_replay.py, docs/_validate.py, docs/_check_profile.py, docs/_check_reading.py"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-12"
  },
  "solution": [
   {
@@ -118,9 +118,15 @@
    "what": "Prior-art recheck on the day of posting (PRIOR_ART.md): Müller year displays, four GitHub projects on the Figaro notices, Cyphersolver, Zenodo, Google Books, Cryptiana, Schmeh.",
    "result": "worked"
   },
-  {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 62 tokens, 16 types, fr-modern order 4: reading -3.517 per letter; Verdict: too short.", "result": "partial"}
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "On Daniel Bourdeau’s suggestion, treated 50 before mots as a numeral like 3 before francs. Excluding both changes 10/15 to 10/14. Kept 36 and 30 open in envoyer.",
+   "result": "partial"
+  },
+  {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 62 tokens, 16 types, fr-modern order 4: reading -3.485 per letter; Verdict: too short.", "result": "partial"}
  ],
- "outcome": {"validation": {"date": "2026-12-11", "model": "fr-modern", "file": "validation.tsv", "tokens": 62, "types": 16, "tokens_per_type": 3.88, "score": -3.517, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.843; polyphony 0.065; 2 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+ "outcome": {"validation": {"date": "2026-12-12", "model": "fr-modern", "file": "validation.tsv", "tokens": 62, "types": 16, "tokens_per_type": 3.88, "score": -3.485, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.848; polyphony 0.065; 1 unread tokens left out; annealer on the real text from random keys reached n/a"},
   "class": "read in part",
   "key": "not applicable",
   "method": "read after matching with key from external sources",
@@ -130,7 +136,7 @@
     "label": "5614 · 436",
     "method": "read after matching with key from external sources",
     "extent": "partial",
-    "basis": "The figures run on: 1 to 9 and the tens 10 to 90 each stand for a letter, so a figure followed by a 0 is one sign. Under the published table the notice reads from its first sign. Three places are emended and marked: 20 (h) where Figaro needs g, 36 where envoyer needs 30 (o), and the 9 (n) of adieu. The 3 printed alone before francs is taken as a clear numeral, the price. Two signs stay unread: 50 (g) before mots and 5 (b) before aime."
+    "basis": "The figures run on: 1 to 9 and the tens 10 to 90 each stand for a letter, so a figure followed by a 0 is one sign. Under the published table the notice reads from its first sign. Three places are emended and marked: 20 (h) where Figaro needs g, 36 where envoyer needs 30 (o), and the 9 (n) of adieu. The isolated 3 and 50 before francs and mots are treated as clear numerals. The tariff has not been verified. The 5 (b) before aime stays unread. Both 36 and 30 in envoyer remain open."
    }
   ],
   "contribution": [
@@ -138,10 +144,10 @@
    "decipherment with ambiguous key"
   ],
   "verification": ["key confirms"],
-  "fraction_read": 0.666667,
+  "fraction_read": 0.714286,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "10 of 15 cipher words read with no bracket or hole (a word with an emended, supplied or unread letter counts as a hole); counted from notices/*/reading.txt by finish.py, cross-checked by docs/_replay.py.",
+  "fraction_read_source": "10 of 14 words inside ⟦⟧ in notices/5614/reading.txt. Exclude 3 and 50. Count each bracketed word or hole as unread. docs/_replay.py gives nine exact words and one i/y.",
   "key_file": "key.tsv",
   "key_evidence": "The published table reads the notice from its first sign (ecrivons par fi-aro seul moyen il faut ...) with three one-figure slips marked; the merged cells are declared as polyphony.",
   "provenance": "contributed",
@@ -177,18 +183,13 @@
     "translation": "notices/5614/english.txt",
     "cipher_markup": "⟦⟧",
     "summary": "Proposes to correspond through the newspaper, the only way left, gives the price of a notice and closes with a farewell.",
-    "cipher_words": 15,
-    "holes": 5,
-    "read_share": 0.666667,
-    "note": "The figures run on: 1 to 9 and the tens 10 to 90 each stand for a letter, so a figure followed by a 0 is one sign. Under the published table the notice reads from its first sign. Three places are emended and marked: 20 (h) where Figaro needs g, 36 where envoyer needs 30 (o), and the 9 (n) of adieu. The 3 printed alone before francs is taken as a clear numeral, the price. Two signs stay unread: 50 (g) before mots and 5 (b) before aime. Measured: 15 cipher words, 5 with a bracket or hole (Fi[g]aro, env[o]yer, [#], Adie[u], [#]); 64 signs, 2 unread."
+    "cipher_words": 14,
+    "holes": 4,
+    "read_share": 0.714286,
+    "note": "The figures run on: 1 to 9 and the tens 10 to 90 each stand for a letter, so a figure followed by a 0 is one sign. Under the published table the notice reads from its first sign. Three places are emended and marked: 20 (h) where Figaro needs g, 36 where envoyer needs 30 (o), and the 9 (n) of adieu. The isolated 3 and 50 before francs and mots are treated as clear numerals. The tariff has not been verified. The 5 (b) before aime stays unread. Both 36 and 30 in envoyer remain open. Measured over 14 cipher words. The four holes are Fi[g]aro, env[o]yer, Adie[u] and the sign before aime. Of 63 signs, one is unread."
    }
   ],
   "gaps": [
-   {
-    "item": "The sign 50 before mots (line 2)",
-    "blocker": "too-short",
-    "detail": "The table gives g, which makes no word; a number of words for the price (5 or 50) fits the sense; no second instance, and the 1876 rate for these notices was not found."
-   },
    {
     "item": "The sign 5 before aime (line 3)",
     "blocker": "too-short",
