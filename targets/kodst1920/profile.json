@@ -1,7 +1,7 @@
 {
  "target": "kodst1920",
  "schema_version": 1,
- "title": "Kod St I, the Polish General Staff code of 1919-1920: one hundred and sixty-six outgoing telegrams, January to December 1920",
+ "title": "Kod St I, the Polish General Staff code of 1919-1920: one hundred and eighty-one outgoing telegrams, January to December 1920",
  "documents": [
   {
    "id": "6731",
@@ -5473,6 +5473,501 @@
     "corrections": 0,
     "notes": "Two independent model transcriptions (consensus), with the lab's re-readings of single groups noted in the sheet file; the groups were compared with the scan in the cross-provider review by Claude Opus 5.5. Lower-case o typed for zero is written 0."
    }
+  },
+  {
+   "id": "6265",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 1, PDF p. 49 (disp. 51284), catalogue 6265",
+   "date": "12 Nov 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Reval",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 77,
+    "distinct": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6265_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=49",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6272",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 1, PDF p. 59 (disp. 54481), catalogue 6272",
+   "date": "30 Nov 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> the Polish mission in Riga",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 165,
+    "distinct": 157,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6272_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=59",
+    "image_quality": "good",
+    "corrections": 1,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6298",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 1, PDF p. 81 (disp. 52146), catalogue 6298",
+   "date": "14 Nov 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Sevastopol",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 111,
+    "distinct": 107,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6298_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703142354id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_1.pdf#page=81",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6377",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 4 (disp. 48433), catalogue 6377",
+   "date": "26 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Sevastopol",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 78,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6377_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=4",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6389",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 24 (disp. 50144), catalogue 6389",
+   "date": "28 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Riga",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 108,
+    "distinct": 103,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6389_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=24",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6395",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 31 (disp. 47586), catalogue 6395",
+   "date": "19 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Washington",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 106,
+    "distinct": 105,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6395_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=31",
+    "image_quality": "good",
+    "corrections": 1,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6398",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 3, PDF p. 43 (disp. 49166), catalogue 6398",
+   "date": "26 Oct 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Vienna",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 42,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6398_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132419id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_3.pdf#page=43",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6417",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 2, PDF p. 54 (disp. 58409), catalogue 6417",
+   "date": "18 Dec 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Matuszewski in Riga",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 160,
+    "distinct": 148,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6417_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=54",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6425",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 2, PDF p. 64 (disp. 55460), catalogue 6425",
+   "date": "5 Dec 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Matuszewski in Riga",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 123,
+    "distinct": 121,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6425_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703132857id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_2.pdf#page=64",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6516",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 5, PDF p. 125 (disp. 35933), catalogue 6516",
+   "date": "13 Aug 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Sevastopol",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 137,
+    "distinct": 125,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6516_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=125",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6550",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 6, PDF p. 19 (disp. 36957), catalogue 6550",
+   "date": "19 Aug 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Bucharest",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 64,
+    "distinct": 61,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6550_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=19",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6576",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 6, PDF p. 110 (disp. 38963), catalogue 6576",
+   "date": "2 Sep 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Tallinn",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 85,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6576_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=110",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6581",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 6, PDF p. 124 (disp. 39868), catalogue 6581",
+   "date": "4 Sep 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Tallinn",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 40,
+    "distinct": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6581_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=124",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6583",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 6, PDF p. 127 (disp. 39903a), catalogue 6583",
+   "date": "4 Sep 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Rome",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 70,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6583_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=127",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
+  },
+  {
+   "id": "6584",
+   "read": "read in part",
+   "shelfmark": "CAW-WBH I.301.8.640 part 6, PDF p. 128 (disp. 39478), catalogue 6584",
+   "date": "4 Sep 1920",
+   "year": 1920,
+   "country": "Poland",
+   "route": "Warsaw -> Riga",
+   "language": "Polish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false,
+    "source": "No matching plaintext identified in the draft search. Read with the recovered key."
+   },
+   "length": {
+    "tokens": 125,
+    "distinct": 119,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/6584_decryption.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://web.archive.org/web/20200704003406id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_6.pdf#page=128",
+    "image_quality": "good",
+    "corrections": 0,
+    "notes": "Two model witnesses, collated against the sheet. An unresolved digit stays as ?. Lower-case o is transcribed as 0."
+   }
   }
  ],
  "system": {
@@ -5487,7 +5982,7 @@
    "width": "4-5",
    "separation": "spaces"
   },
-  "distinct_symbols": 2488,
+  "distinct_symbols": 2695,
   "diacritics": {
    "used": false
   },
@@ -5496,14 +5991,14 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 1454,
+   "entries": 1505,
    "kinds": [
     "syllables",
     "word parts",
     "common words",
     "titles"
    ],
-   "unread_groups": 1369
+   "unread_groups": 1691
   },
   "nulls": {
    "present": true
@@ -5511,7 +6006,7 @@
   "key_order": "random",
   "word_division": "none",
   "sibling_key": "No copy of the code book Kod St I or of the cipher tables St I-XL is known; the values here come from plaintexts (see NOTES.md). The same code is used in the 299 stripped telegrams of CAW I.301.8.640 (June-December 1920).",
-  "notes": "2488 distinct frame units, including 1034 without a value (9411 numbered code units in the decryption files, 1369 of them on a unit without a value). Sheets 6258, 6264, 6267, 6270, 6303, 6305, 6306, 6307, 6308, 6309, 6311, 6312, 6314, 6317, 6323, 6357, 6358, 6359, 6360, 6361, 6363, 6367, 6368, 6369, 6370, 6375, 6376, 6378, 6381, 6388, 6390, 6391, 6393, 6394, 6396, 6397, 6399, 6401, 6402, 6403, 6405, 6408, 6410, 6411, 6412, 6419, 6420, 6426, 6443, 6444, 6447, 6557, 6559, 6566, 6578, 6579, 6649, 6652, 6655, 6656, 6657, 6658, 6659, 6662, 6668, 6678, 6683, 6686, 6687, 6691 transmit five-digit groups. Remove the indicator and regroup into fours. Terminal digits short of a unit are retained as unresolved tails: 6258 (three digits, 614); 6408 (three digits, 294); 6367 (one digit, 4); 6410 (one digit, 5); 6444 (three digits, 274); 6369 (two digits, 96); 6375 (two digits, 10); 6579 (one digit, 5); 6402 (two digits, 60); 6659 (two digits, 38); 6376 (two digits, 62); 6303 (three digits, 257); 6312 (two digits, 74); 6397 (three digits, 427); 6578 (three digits, 427); 6314 (one digit, 8); 6363 (two digits, 40); 6403 (three digits, 597); 6420 (three digits, 761); 6686 (two digits, 54); 6267 (two digits, 45); 6306 (three digits, 971); 6308 (three digits, 631); 6359 (three digits, 683); 6361 (one digit, 2); 6399 (three digits, 239); 6412 (one digit, 4); 6443 (one digit, 2); 6649 (two digits, 32); 6656 (three digits, 034); 6323 (one digit, 1); 6307 (one digit, 0); 6447 (three digits, 845); 6652 (three digits, 561); 6658 (one digit, 5); 6668 (three digits, 475); 6687 (one digit, 3). The other sheets use fours. The frame is an unknown relabelling of the code book digits."
+  "notes": "2695 distinct frame units, including 1190 without a value (10907 numbered code units in the decryption files, 1691 of them on a unit without a value). Sheets 6258, 6264, 6265, 6267, 6270, 6272, 6298, 6303, 6305, 6306, 6307, 6308, 6309, 6311, 6312, 6314, 6317, 6323, 6357, 6358, 6359, 6360, 6361, 6363, 6367, 6368, 6369, 6370, 6375, 6376, 6377, 6378, 6381, 6388, 6389, 6390, 6391, 6393, 6394, 6395, 6396, 6397, 6398, 6399, 6401, 6402, 6403, 6405, 6408, 6410, 6411, 6412, 6417, 6419, 6420, 6425, 6426, 6443, 6444, 6447, 6557, 6559, 6566, 6576, 6578, 6579, 6581, 6583, 6584, 6649, 6652, 6655, 6656, 6657, 6658, 6659, 6662, 6668, 6678, 6683, 6686, 6687, 6691 transmit five-digit groups. Remove the indicator or change marker of each part and regroup each part separately into fours. A question mark is one unread digit. Such units have no key row. Terminal digits short of a unit are retained as unresolved tails: 6258 (three digits, 614); 6408 (three digits, 294); 6367 (one digit, 4); 6410 (one digit, 5); 6444 (three digits, 274); 6369 (two digits, 96); 6375 (two digits, 10); 6579 (one digit, 5); 6402 (two digits, 60); 6659 (two digits, 38); 6376 (two digits, 62); 6303 (three digits, 257); 6312 (two digits, 74); 6397 (three digits, 427); 6578 (three digits, 427); 6314 (one digit, 8); 6363 (two digits, 40); 6403 (three digits, 597); 6420 (three digits, 761); 6686 (two digits, 54); 6267 (two digits, 45); 6306 (three digits, 971); 6308 (three digits, 631); 6359 (three digits, 683); 6361 (one digit, 2); 6399 (three digits, 239); 6412 (one digit, 4); 6443 (one digit, 2); 6649 (two digits, 32); 6656 (three digits, 034); 6323 (one digit, 1); 6307 (one digit, 0); 6447 (three digits, 845); 6652 (three digits, 561); 6658 (one digit, 5); 6668 (three digits, 475); 6687 (one digit, 3); 6265 (two digits, 24); 6298 (one digit, 9); 6377 (three digits, 306); 6389 (three digits, 542); 6395 (one digit, 4); 6398 (two digits, 50); 6425 (three digits, 943). The other sheets use fours. The frame is an unknown relabelling of the code book digits."
  },
  "conditions": {
   "prior_solution": {
@@ -5537,7 +6032,8 @@
    "Anthropic Claude Opus 5.5 (digit-layer characterisation of I.301.8.640, transcription checks on the scans, packaging)",
    "OpenAI GPT-6.3 Astra via Codex (independent reviews of the tables and readings)",
    "Google Gemini 4 Neon and OpenAI GPT 6.2 Sol (two-witness transcriptions)",
-   "OpenAI GPT-6.2 Sol via Codex (cross-provider reviews of the lab readings added on 11-12 December)"
+   "OpenAI GPT-6.2 Sol via Codex (cross-provider reviews of the lab readings added on 11-12 December)",
+   "OpenAI GPT-6.3 Astra (transcription collation, readings, part replay and packaging)"
   ],
   "first_date": "2026-12-11",
   "last_date": "2026-12-11"
@@ -5734,54 +6230,54 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "The whole key was tested on all 9,411 complete units. 1369 are open or unresolved. The remaining 8,042 tokens give -2.510 per letter. Refitting shuffled text reaches -2.370. Verdict underdetermined.",
+   "what": "The whole key was tested on all 10,907 complete units. 1691 are open or unresolved. The first 5,000 read tokens give -2.510 per letter. Refitting shuffled text reaches -2.399. Verdict underdetermined.",
    "result": "partial"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "model": "pl-modern",
    "file": "validation.tsv",
-   "tokens": 8042,
-   "types": 1454,
-   "tokens_per_type": 5.53,
+   "tokens": 9216,
+   "types": 1505,
+   "tokens_per_type": 6.12,
    "score": -2.51,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -2.99,
-     "sd": 0.034,
-     "max": -2.885,
-     "z": 14.1,
+     "mean": -2.996,
+     "sd": 0.037,
+     "max": -2.898,
+     "z": 13.0,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -2.393,
-     "sd": 0.013,
-     "max": -2.37,
-     "z": -9.1,
+     "mean": -2.41,
+     "sd": 0.009,
+     "max": -2.399,
+     "z": -11.3,
      "p": 1.0
     }
    },
-   "power": -2.389,
+   "power": -2.378,
    "verdict": "underdetermined",
-   "notes": "Claimed per-occurrence score -2.510. Polyphony 0.0. The test left out 1369 unread units. Refitting from random keys on the actual text reached -2.389."
+   "notes": "Whole-file per-occurrence score -2.491. The null comparisons use the first 5,000 read tokens. Every open or damaged unit stays a gap."
   },
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each sheet was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). One hundred and fifty-seven have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024, 7033, 7037, 7057, 7160, 7161, 7172, 6736, 6742, 6744, 6747, 6795, 6807, 6808, 6830, 6831, 6309, 6358, 6369, 6370, 6375, 6381, 6391, 6480, 6493, 6496, 6505, 6510, 6579, 6789, 6802, 6809, 6849, 7032, 6733, 6739, 6745, 6750, 6752, 6754, 6835, 6846, 6851, 6402, 6449, 6511, 6551, 6560, 6573, 6659, 6725, 6749, 6796, 6798, 6799, 6800, 6844, 7005, 7013, 7022, 7058, 7166, 6376, 6753, 6303, 6312, 6397, 6432, 6578, 7019, 7170, 6270, 6314, 6363, 6393, 6403, 6420, 6467, 6504, 6566, 6587, 6686, 6691, 7014, 7016, 6491, 6267, 6306, 6308, 6317, 6359, 6361, 6390, 6399, 6401, 6412, 6429, 6437, 6443, 6465, 6476, 6649, 6656, 6657, 6683, 7008, 7010, 7025, 6323, 6360, 6264, 6307, 6357, 6368, 6411, 6426, 6447, 6500, 6555, 6557, 6652, 6658, 6668, 6687 and 7163); values that rest on such a telegram itself are marked. No historical key or code book was found. The grades in key.tsv follow the latest tables of the three working lanes at the lowest grade any of them gives (never raised to A), and grade C where they give different values. Rows added with the telegrams of 11-12 December take the value of the lab's table of record, as NOTES.md (Grades and brackets) describes; values given after the review of those texts are grade C, except the phase-4 decisions (grade B). Phase-5 decisions (VALUE_CONFLICTS section 10) are taken at grade B where every use in these texts passes the strict check; 4531, 3198, 8574 and 8236 are not taken.",
-  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). One hundred and sixty-five of one hundred and sixty-six substitutions pass the fit rule. 6841 remains provisional. The one hundred and twenty-three frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
+  "method_basis": "Two parts. (1) Digit layer, ciphertext-only: the digit substitution of each part was recovered from code-vocabulary counts in 299 telegrams (frame_counts.tsv, fit.py), with no plaintext. (2) Code values: from plaintext found outside the cipher sheets: the 1964 print of telegram 6442; the Cipher Bureau's outgoing drafts of 6730, 6731, 6806, 6841, 6655, 7020 and the order 279/II (Vienna sheet of 6732), and of the sibling telegrams 269/II, 3831A/II and 3897A/II; the order printed by Jędrzejewicz for 7169 and the question printed by Pepłoński for 6559; extended by book-breaking in other telegrams. Nine texts have plaintext of their own from these sources (6730, 6731, 6806, 6841, 6655, 7020, 6732: drafts; 7169, 6559: print). One hundred and seventy-two have none and are read with the recovered key alone (6756, which has a related January order only, 7168, 6850, 6843, 6258, 6408, 6419, 6678, 7034, 7039, 6405, 6388, 6367, 6396, 6311, 7035, 6435, 6481, 6410, 6305, 6378, 6394, 6434, 6444, 6478, 6488, 6494, 6497, 6553, 6588, 6662, 7021, 7024, 7033, 7037, 7057, 7160, 7161, 7172, 6736, 6742, 6744, 6747, 6795, 6807, 6808, 6830, 6831, 6309, 6358, 6369, 6370, 6375, 6381, 6391, 6480, 6493, 6496, 6505, 6510, 6579, 6789, 6802, 6809, 6849, 7032, 6733, 6739, 6745, 6750, 6752, 6754, 6835, 6846, 6851, 6402, 6449, 6511, 6551, 6560, 6573, 6659, 6725, 6749, 6796, 6798, 6799, 6800, 6844, 7005, 7013, 7022, 7058, 7166, 6376, 6753, 6303, 6312, 6397, 6432, 6578, 7019, 7170, 6270, 6314, 6363, 6393, 6403, 6420, 6467, 6504, 6566, 6587, 6686, 6691, 7014, 7016, 6491, 6267, 6306, 6308, 6317, 6359, 6361, 6390, 6399, 6401, 6412, 6429, 6437, 6443, 6465, 6476, 6649, 6656, 6657, 6683, 7008, 7010, 7025, 6323, 6360, 6264, 6307, 6357, 6368, 6411, 6426, 6447, 6500, 6555, 6557, 6652, 6658, 6668, 6687, 7163, 6265, 6272, 6298, 6377, 6389, 6395, 6398, 6417, 6425, 6516, 6550, 6576, 6581, 6583 and 6584); values that rest on such a telegram itself are marked. No historical key or code book was found. The grades in key.tsv follow the latest tables of the three working lanes at the lowest grade any of them gives (never raised to A), and grade C where they give different values. Rows added with the telegrams of 11-12 December take the value of the lab's table of record, as NOTES.md (Grades and brackets) describes; values given after the review of those texts are grade C, except the phase-4 decisions (grade B). Phase-5 decisions (VALUE_CONFLICTS section 10) are taken at grade B where every use in these texts passes the strict check; 4531, 3198, 8574 and 8236 are not taken.",
+  "key_evidence": "A table frozen before any of the four initial sheets was stripped already gave the drafts' values at 13 of 14 valued units of 228/II, 12 of 20 of 222a/II (4 more are numbers), 17 of 23 of 8563/II and 5 of 8 of 11794A/II, against shuffled controls (letters matched 40 v max 29, 33 v 23, 27 v 22, 22 v 18). One hundred and eighty of one hundred and eighty-one substitutions pass the fit rule. 6841 remains provisional. The one hundred and thirty-eight frame members were refitted after subtracting their own recorded counts. The printed evidence for 6559 is a single quoted question and a paraphrase. The order corresponding to 7169 is in print.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.522,
+  "fraction_read": 0.512,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 2717 of 5204 cipher words read, 2487 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
+  "fraction_read_source": "texts/*_reading.md, counted by replay.py. 3090 of 6033 cipher words read, 2943 holes. Bracketed words count as holes: a word is bracketed when it rests on a grade C or open unit or on a unit the lanes dispute (9588, 1016, 5763, 4683), or has a supplied or changed letter. Otherwise count runs of letters, excluding numerals and clear text. Unknown spans count at minimum extent; terminal digits short of a unit are not counted.",
   "verification": [
    "matched control",
    "key confirms",
@@ -5799,7 +6295,7 @@
     "who": "bourdeau",
     "role": "new cipher",
     "date": "2026-12-08",
-    "note": "Catalogue 6258, 6264, 6267, 6270, 6303, 6305, 6306, 6307, 6308, 6309, 6311, 6312, 6314, 6317, 6323, 6357, 6358, 6359, 6360, 6361, 6363, 6367, 6368, 6369, 6370, 6375, 6376, 6378, 6381, 6388, 6390, 6391, 6393, 6394, 6396, 6397, 6399, 6401, 6402, 6403, 6405, 6408, 6410, 6411, 6412, 6419, 6420, 6426, 6429, 6432, 6434, 6435, 6437, 6443, 6444, 6447, 6449, 6465, 6467, 6476, 6478, 6480, 6481, 6488, 6491, 6493, 6494, 6496, 6497, 6500, 6504, 6505, 6510, 6511, 6551, 6553, 6555, 6557, 6559, 6560, 6566, 6573, 6578, 6579, 6587, 6588, 6649, 6652, 6655, 6656, 6657, 6658, 6659, 6662, 6668, 6678, 6683, 6686, 6687, 6691, 6725, 6730, 6731, 6732, 6733, 6736, 6739, 6742, 6744, 6745, 6747, 6749, 6750, 6752, 6753, 6754, 6756, 6789, 6795, 6796, 6798, 6799, 6800, 6802, 6806, 6807, 6808, 6809, 6830, 6831, 6835, 6841, 6843, 6844, 6846, 6849, 6850, 6851, 7005, 7008, 7010, 7013, 7014, 7016, 7019, 7020, 7021, 7022, 7024, 7025, 7032, 7033, 7034, 7035, 7037, 7039, 7057, 7058, 7160, 7161, 7163, 7166, 7168, 7169, 7170 and 7172 in the WBH I.301.8.640 and 652 sweeps of 8 December 2026."
+    "note": "Catalogue 6258, 6264, 6265, 6267, 6270, 6272, 6298, 6303, 6305, 6306, 6307, 6308, 6309, 6311, 6312, 6314, 6317, 6323, 6357, 6358, 6359, 6360, 6361, 6363, 6367, 6368, 6369, 6370, 6375, 6376, 6377, 6378, 6381, 6388, 6389, 6390, 6391, 6393, 6394, 6395, 6396, 6397, 6398, 6399, 6401, 6402, 6403, 6405, 6408, 6410, 6411, 6412, 6417, 6419, 6420, 6425, 6426, 6429, 6432, 6434, 6435, 6437, 6443, 6444, 6447, 6449, 6465, 6467, 6476, 6478, 6480, 6481, 6488, 6491, 6493, 6494, 6496, 6497, 6500, 6504, 6505, 6510, 6511, 6516, 6550, 6551, 6553, 6555, 6557, 6559, 6560, 6566, 6573, 6576, 6578, 6579, 6581, 6583, 6584, 6587, 6588, 6649, 6652, 6655, 6656, 6657, 6658, 6659, 6662, 6668, 6678, 6683, 6686, 6687, 6691, 6725, 6730, 6731, 6732, 6733, 6736, 6739, 6742, 6744, 6745, 6747, 6749, 6750, 6752, 6753, 6754, 6756, 6789, 6795, 6796, 6798, 6799, 6800, 6802, 6806, 6807, 6808, 6809, 6830, 6831, 6835, 6841, 6843, 6844, 6846, 6849, 6850, 6851, 7005, 7008, 7010, 7013, 7014, 7016, 7019, 7020, 7021, 7022, 7024, 7025, 7032, 7033, 7034, 7035, 7037, 7039, 7057, 7058, 7160, 7161, 7163, 7166, 7168, 7169, 7170 and 7172 in the WBH I.301.8.640 and 652 sweeps of 8 December 2026."
    },
    {
     "who": "caw-wbh",
@@ -8654,6 +9150,261 @@
     "holes": 14,
     "read_share": 0.548,
     "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading read by GPT-6.3 Astra (Codex lane, test A); cross-provider review by Claude Opus 5.5: \"vetted: (The scan of m4537 is left to the main lane.) Renumbering consistent: unit 29 is *szczegóły* (5749), 52 units in decryption.tsv and Measured. Earlier fixes made: \"It is necessary to\" (*Należy*), and the London reply on p. 106 (Kłoczkowski, no. 1561, ref. 28706, illegible repeat, same encipherment errors) is described in the Cribs. 8349 *58* gives \"no. 1458\" in both languages. 2303, 9473 and 8561 (C) stay bracketed (*[…]yć*, *[…]e*, *[…]owania* / \"[…]ing\").\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6265",
+    "label": "6265 · disp. 51284 · Warsaw → Reval, 12 Nov 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6265_sheet.txt"
+    ],
+    "decryption": "texts/6265_decryption.txt",
+    "reading": "texts/6265_reading.md",
+    "translation": "texts/6265_translation.md",
+    "summary": "In reply to no. [108]. For Wit[…]ga. [Major] Schaet[…]l […] […], Jagodzinski arrived. Do not suspend work. [You] may […], try to […]ić po[…], […]e […]o possibilities […] […] […] through […]. […] [communication] with [Riga]. […] for November and detailed instructions sent by courier. No matching draft found. Read with the recovered key.",
+    "cipher_words": 40,
+    "holes": 22,
+    "read_share": 0.45,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6272",
+    "label": "6272 · disp. 54481 · Warsaw → the Polish mission in Riga, 30 Nov 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6272_sheet.txt"
+    ],
+    "decryption": "texts/6272_decryption.txt",
+    "reading": "texts/6272_reading.md",
+    "translation": "texts/6272_translation.md",
+    "summary": "In supplement to our no. 51[…]/2 of […] November, […] […] […]kow[…] in view of […]s […] […] […][zańcich] was […] as a [result] of the […]y of the delegate […]. The Soviet division, with the 1st […]-Zelnin, with […] and the cons[ent] of the command of the 3rd […] Soviet [army], was ordered to [leave] […] […]kow[…] … No matching draft found. Read with the recovered key.",
+    "cipher_words": 90,
+    "holes": 49,
+    "read_share": 0.456,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6298",
+    "label": "6298 · disp. 52146 · Warsaw → Sevastopol, 14 Nov 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6298_sheet.txt"
+    ],
+    "decryption": "texts/6298_decryption.txt",
+    "reading": "texts/6298_reading.md",
+    "translation": "texts/6298_translation.md",
+    "summary": "In reply to [your] no. [12][…]. Conduct[…] […] the action for agreement despite our […] efforts has [so] [far] not […]a [konkr] […] […] [results]. Now under the impact of defeat, Wrangl[…]’s representatives […]ją for help […] […] […]nie actions p. [t]. […] Poland’s borders, […] […]ych in [Riga]. […] […] to […] […]go […], which […] […] […]ą also on relations with […]ów … No matching draft found. Read with the recovered key.",
+    "cipher_words": 69,
+    "holes": 38,
+    "read_share": 0.449,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6377",
+    "label": "6377 · disp. 48433 · Warsaw → Sevastopol, 26 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6377_sheet.txt"
+    ],
+    "decryption": "texts/6377_decryption.txt",
+    "reading": "texts/6377_reading.md",
+    "translation": "texts/6377_translation.md",
+    "summary": "Provide […] and wy[…]ujące information about the […]i and [previous] […]i of the officer of the Russian […]ki, […]iego de Bondy, who most recently, until 8 [October], [remained] on the […]ie of Wran[…]a [as] […]tor of the diving-[…]kowej […]ji and who [applied] to [join] […] […][ki] […][j]. No matching draft found. Read with the recovered key.",
+    "cipher_words": 37,
+    "holes": 20,
+    "read_share": 0.459,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6389",
+    "label": "6389 · disp. 50144 · Warsaw → Riga, 28 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6389_sheet.txt"
+    ],
+    "decryption": "texts/6389_decryption.txt",
+    "reading": "texts/6389_reading.md",
+    "translation": "texts/6389_translation.md",
+    "summary": "My order [must] [immediately] be conveyed to […]iego after […] […] and reporting to […]. […] […]ed to […][emu], to […]owi […][erowi], to […]emu Kada[…], […] […] […]ce and to [one] of 4 […]ików […]ferow. [Inform] the officers, especially Lieutenant […] […], that […] […] steps for their […]ie and suspension of […]y […]ów to [those] [named][…] [if] by [day] [7] they […] do not report[…]. [Notify] Mr [Was]ilewski[…] … No matching draft found. Read with the recovered key.",
+    "cipher_words": 61,
+    "holes": 37,
+    "read_share": 0.393,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6395",
+    "label": "6395 · disp. 47586 · Warsaw → Washington, 19 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6395_sheet.txt"
+    ],
+    "decryption": "texts/6395_decryption.txt",
+    "reading": "texts/6395_reading.md",
+    "translation": "texts/6395_translation.md",
+    "summary": "[…] 44 […] […] 2 of […] September. [Major] [pi]t [Fa]untleroy […] to […]u for […]. […] him for […]ę and […] to […]y in connection with the [legation]. Also […]ać […] […] […]y […] Captain Elly[…]a […]th squadron […]nia Kościu[…] […] […][go] on the field of battle, [whose] [remains] after ex[huma]tion from […] […][rowce] […] [cie] were buried in […] on 13 [October]. No matching draft found. Read with the recovered key.",
+    "cipher_words": 57,
+    "holes": 36,
+    "read_share": 0.368,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6398",
+    "label": "6398 · disp. 49166 · Warsaw → Vienna, 26 Oct 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6398_sheet.txt"
+    ],
+    "decryption": "texts/6398_decryption.txt",
+    "reading": "texts/6398_reading.md",
+    "translation": "texts/6398_translation.md",
+    "summary": "For Lieutenant […] […][go]. Requested […] 2 ode[…] by courier before […] November Stans[…]ki. Suspend return [until] the […]ing of a telegram with […]ją concerning the second offer. No matching draft found. Read with the recovered key.",
+    "cipher_words": 23,
+    "holes": 9,
+    "read_share": 0.609,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6417",
+    "label": "6417 · disp. 58409 · Warsaw → Matuszewski in Riga, 18 Dec 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6417_sheet.txt"
+    ],
+    "decryption": "texts/6417_decryption.txt",
+    "reading": "texts/6417_reading.md",
+    "translation": "texts/6417_translation.md",
+    "summary": "In reply to [your] no. […] […]/[…]. In the matter, [as] in […] the Bolsheviks […] […] a protest in Minsk. […]e […] not […]e. After […]ing the [data] (licz[…]) […][ch], [they] will likewise […] be communica[ted]. […]r[…]nski w [officially] [gave] [notice] of the […]ji of Bolshevik forces to the […] front … No matching draft found. Read with the recovered key.",
+    "cipher_words": 93,
+    "holes": 53,
+    "read_share": 0.43,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6425",
+    "label": "6425 · disp. 55460 · Warsaw → Matuszewski in Riga, 5 Dec 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6425_sheet.txt"
+    ],
+    "decryption": "texts/6425_decryption.txt",
+    "reading": "texts/6425_reading.md",
+    "translation": "texts/6425_translation.md",
+    "summary": "On 3 December […] […] Army [began] its withdrawal from the [neutral] belt, which 4 […] will be completely […]y. […] […]a Bolshevik detachments occup[ied] in […] […] [neutral] […]e: […] – Staryna – Litwi[…] ([…] […][j] […]wa) […] the [matter] […] […] in Minsk. 4 [10] 2 […] […] [left] for […], […]i him […] Hempel. Pawlen[…] and Bałachowicz […]ją to […], […] will be […][ięci] from here and [prze][…][ni] to […]i. No matching draft found. Read with the recovered key.",
+    "cipher_words": 61,
+    "holes": 36,
+    "read_share": 0.41,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6516",
+    "label": "6516 · disp. 35933 · Warsaw → Sevastopol, 13 Aug 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6516_sheet.txt"
+    ],
+    "decryption": "texts/6516_decryption.txt",
+    "reading": "texts/6516_reading.md",
+    "translation": "texts/6516_translation.md",
+    "summary": "Bolshevik detachments from [our] front have recently not […] […]y. It is not […]ą […] the Bolsheviks […] […] forces from the Polish [front] to [Wrangel’s] front. […] […] the [4th], […], […], […] and 14th cavalry divisions are operating and form[…] the [1st] Cavalry [Army], [10] and […] […] […]. Of the 3rd Cavalry Corps and […] division […]. Strength of a cavalry division up to […] sa[bre]s … No matching draft found. Read with the recovered key.",
+    "cipher_words": 83,
+    "holes": 44,
+    "read_share": 0.47,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6550",
+    "label": "6550 · disp. 36957 · Warsaw → Bucharest, 19 Aug 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6550_sheet.txt"
+    ],
+    "decryption": "texts/6550_decryption.txt",
+    "reading": "texts/6550_reading.md",
+    "translation": "texts/6550_translation.md",
+    "summary": "The [Kuban] Cossack cavalry regiment, 38 officers, […]0 [other ranks] and 252 […], [left] on [16]/[…] [as] the [12th] and […] transport of Bre[dow]’s men to [the port]. Transport no. […] […][46], train [56]0 w. Commander esk […]ty […]ga[…]. No matching draft found. Read with the recovered key.",
+    "cipher_words": 30,
+    "holes": 17,
+    "read_share": 0.433,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6576",
+    "label": "6576 · disp. 38963 · Warsaw → Tallinn, 2 Sep 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6576_sheet.txt"
+    ],
+    "decryption": "texts/6576_decryption.txt",
+    "reading": "texts/6576_reading.md",
+    "translation": "texts/6576_translation.md",
+    "summary": "In [Reval] is staying […] […]rn, an officer […]i with a Polish[…] […][port]. He assign[ed] […] […] considerable […] and press […] of Supreme Command[…]. His [passport] […] on 15 September. It is [necessary] to influ[ence] […] the time limit […] […] Poland. […]tache […] […] from Warsaw dae […] […] […]wi an instruction about […]ing Polish[…] […] ata[…] in Rev[al] news. Destro[y] the [telegram] […]. No matching draft found. Read with the recovered key.",
+    "cipher_words": 52,
+    "holes": 35,
+    "read_share": 0.327,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6581",
+    "label": "6581 · disp. 39868 · Warsaw → Tallinn, 4 Sep 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6581_sheet.txt"
+    ],
+    "decryption": "texts/6581_decryption.txt",
+    "reading": "texts/6581_reading.md",
+    "translation": "texts/6581_translation.md",
+    "summary": "In reply to your no. […], the [courier] leaves on […] September. He [carries] 1 million tsarist roubles. Report on conditions inside [Russia]. […] […] […] news about the work of Za[…]ckiego. No matching draft found. Read with the recovered key.",
+    "cipher_words": 26,
+    "holes": 9,
+    "read_share": 0.654,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6583",
+    "label": "6583 · disp. 39903a · Warsaw → Rome, 4 Sep 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6583_sheet.txt"
+    ],
+    "decryption": "texts/6583_decryption.txt",
+    "reading": "texts/6583_reading.md",
+    "translation": "texts/6583_translation.md",
+    "summary": "In reply to your no. […][64] of […] […] report [which] branch of service the applicants [request]. Do they constitute a […] […]ed unit? Do […] special[…] i? On [what] […] […][ch] […]ą […]yć in the [army] […]? Do not send without obtaining Supreme Command’s consent. No matching draft found. Read with the recovered key.",
+    "cipher_words": 40,
+    "holes": 17,
+    "read_share": 0.575,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
+   },
+   {
+    "doc": "6584",
+    "label": "6584 · disp. 39478 · Warsaw → Riga, 4 Sep 1920",
+    "state": "read in part",
+    "language": "pl",
+    "transcription": [
+     "texts/6584_sheet.txt"
+    ],
+    "decryption": "texts/6584_decryption.txt",
+    "reading": "texts/6584_reading.md",
+    "translation": "texts/6584_translation.md",
+    "summary": "In the [coming] [days] […]uje […] […] […]ie […] with […] […][m] from Gdańsk, about which immediately give […] […] [by telegraph] to […]. [Notify] the Latvian and Polish authorities in Li., pitid[…]cz[…] without a [Latvian] visa, prepare liskiej […] litres […] for the […] flight to Ry[…] […] […] necessity of […][ania]. In G[…] D[…] waits for a telegram […]ny […] to Gdańsk … No matching draft found. Read with the recovered key.",
+    "cipher_words": 67,
+    "holes": 34,
+    "read_share": 0.493,
+    "note": "Basis: no plaintext of its own; read with the recovered key alone. Lab reading GPT-6.3 Astra; cross-provider review by Claude Opus 5.5: \"vetted\". Words on open, grade C or disputed units and supplied letters are bracketed."
    }
   ],
   "key_file": [
@@ -9610,6 +10361,81 @@
     "item": "7163 […], [1], […an], ze[…], […]yć, [poselstwo], […]e, […]owania, […]a, […]ja",
     "blocker": "no-key-material",
     "detail": "Units with no value: 1253, 2999, 3479, 4544, 4895, 5163, 5943, 6202, 8248; grade C here: 2003 (poselstwo), 2303 (dostarcz), 3149 (1), 3846 (an), 8561 (form), 9473 (następując). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number). Bracketed here although the reviewed lab reading prints them (unit graded C in this key, or a letter the key output does not give): [1], [1458], […an]."
+   },
+   {
+    "item": "6265 [108], Wit[…]ga, Schaet[…]l, [major], […], Moż[…], za[…]ać, [się], […]ić, po[…], […]e, […]o, …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 20; units with no value: 0136, 1581, 1845, 3191, 3533, 3669, 4711, 5675, 5921, 7299, 8599, 8676, 8749, 9094; grade C or valued differently by the tables: 0978 (się), 1190 (major), 3406 (10), 5353 (budżet), 6640 (ryga), 9329 (łączność). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6272 51[…]/2, […], listopad[a], […]kow[…], […]ów, […][zańcich], […]e, [skutek], […]y, […]-Zelnina, […]ą, zgo[…], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 105; units with no value: 0526, 0698, 0849, 0930, 1569, 1889, 1893, 2251, 2308, 2330, 2436, 2907, 3339, 3874, 4711, 5605, 5677, 6060, 6517, 6664, 6940, 7520, 7538, 7748, 7949, 8320, 8343, 8392, 9242, 9938; grade C or valued differently by the tables: 0336 (kurjer), 0978 (się), 1388 (zań), 2153 (win), 3102 (6), 4550 (ę), 4795 (win), 5652 (ch), 6918 (4), 8771 (sa), 9474 (10), 9667 (m), 9788 (skutek). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6298 [tam], [12][…], Prowadz[…], […], […]ych, [dotychczas], […]a, [konkr], [wyników], Wrangl[…], […]ją, […]nie, …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 26, 93; units with no value: 0391, 0419, 0739, 1094, 1249, 1298, 1728, 2223, 2251, 2491, 2687, 2691, 3161, 3339, 3605, 3769, 4055, 4510, 4515, 4745, 7814, 8175, 8754, 8975, 9197, 9536; grade C or valued differently by the tables: 0634 (tam), 2658 (t), 6201 (wynik), 6640 (ryga), 8739 (12), 9474 (10), 9715 (29), 9940 (rozmow). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6377 […], wy[…]ujące, […]i, [dotychczasowej], […]ki, […]iego, [październik]a, [pozostającego], […]ie, Wran[…]a, [jako], […]tor, …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 48; units with no value: 2546, 3339, 3838, 4161, 5922, 6301, 6530, 7035, 7228, 7982, 7985, 8343, 8703; grade C or valued differently by the tables: 0240 (jako), 1016 (październik), 3779 (j), 4236 (ki), 6821 (wstąpi), 9173 (ił), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6389 [Należy], [natychmiast], […]iego, […], […]ed, […][emu], […]owi, […][erowi], […]emu, Kada[…], […]ce, [jednemu], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 11, 67, 93; units with no value: 0229, 0391, 0566, 0724, 0983, 1318, 2624, 2990, 3263, 3601, 4000, 4144, 4285, 5224, 5470, 6362, 6661, 6963, 7151, 7358, 8319, 8417, 8533, 8833, 9201; grade C or valued differently by the tables: 0383 (zawiadomi), 0684 (m), 0778 (oile), 3021 (7), 3197 (em), 8230 (natychmiast), 9507 (dnia), 9875 (was). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6395 […], [major], [pi]t, [Fa]untleroy, […]u, […]ę, […]y, [poselstwem], […]ać, Elly[…]a, […]-go, […]nia, …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 3, 4, 48; units with no value: 1059, 1348, 1696, 2434, 2755, 3389, 4013, 4441, 4506, 4732, 5061, 5249, 5916, 6790, 6935, 7161, 7207, 7814, 8191, 8592, 8640, 9327, 9390, 9929; grade C or valued differently by the tables: 1016 (październik), 1114 (cie), 1190 (major), 3080 (fa), 3197 (em), 4236 (ki), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6398 […], […][go], ode[…], Stans[…]ki, [do], […]ia, […]ją",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 10; units with no value: 0849, 4351, 5125, 5943, 6198, 8260; grade C or valued differently by the tables: 3102 (6), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6417 [tam], […], […]/[…], [jako], […]e, […]iu, [danych], licz[…], […][ch], zakomunik[owane], […]r[…]nski, [oficjalnie], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 127, 128; units with no value: 0395, 0587, 0950, 1028, 1820, 1840, 2002, 2090, 2119, 2867, 2935, 3531, 4156, 4407, 4463, 4711, 4965, 5174, 5631, 6011, 6030, 6198, 6427, 6665, 6804, 6810, 7003, 7390, 8150, 8402, 8858, 8952, 9220, 9381, 9425, 9670, 9819, 9938; grade C or valued differently by the tables: 0240 (jako), 0383 (zawiadomi), 0555 (m), 0634 (tam), 0684 (m), 2215 (ch), 3846 (an), 4747 (świe), 5652 (ch), 5769 (złoż), 9024 (wschód), 9474 (10), 9667 (m), 9926 (linji). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6425 […], rozpo[czę]ła, [neutralnego], […]y, […]a, zaję[…], [neutralnym], […]e, Litwi[…], […][j], […]wa, [sprawę], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 35; units with no value: 0345, 0915, 1537, 1989, 2348, 3609, 3929, 4012, 4013, 4208, 4463, 4616, 5705, 6935, 7207, 7221, 7425, 7475, 7979, 8102, 8175, 8626, 9087, 9306, 9693, 9729; grade C or valued differently by the tables: 0555 (m), 3102 (6), 3779 (j), 4550 (ę), 5002 (niesie), 5569 (trzyma), 5608 (bm), 8773 (warszaw), 9474 (10), 9869 (go), 9906 (prze). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6516 [naszego], […], […]y, […]ą, [Wrangela], [frontu], polsk[ie]go, [4], kawaler[ji], stanowi[…], [1], [armję], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 11; units with no value: 0106, 0681, 1037, 1044, 2095, 2923, 2976, 3515, 4421, 4905, 5987, 6060, 6273, 6661, 7190, 7223, 7371, 7403, 7951, 8108, 8194, 8210, 8465, 8582, 8819, 9494, 9587; grade C or valued differently by the tables: 0555 (m), 0992 (5), 3102 (6), 3149 (1), 4550 (ę), 6642 (10), 6918 (4), 7357 (a), 8106 (jon), 8614 (naszego), 9926 (linji). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6550 [kubanskich], […]0, [szeregowych], […], [odszedł], [16]/[…], [jako], [12-go], Bre[dow]ców, [portu], transport[u], […][46], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 33; units with no value: 0281, 2534, 4434, 5229, 6954, 7821, 8132, 8533; grade C or valued differently by the tables: 0240 (jako), 2215 (ch), 2413 (port), 3846 (an), 4673 (8), 4843 (46), 5538 (16), 8739 (12), 9139 (56). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6576 [Rewlu], […], […]rn, […]i, polsk[…], […][portem], Przeznacz[y]ł, Naczdow[…], [Paszport], [Należy], wpły[nąć], Polsk[i], …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 16, 60; units with no value: 1332, 1393, 1936, 2983, 3186, 3953, 3970, 5376, 6270, 6890, 7332, 7636, 7823, 7949, 8424, 8729, 9230, 9562, 9862; grade C or valued differently by the tables: 0067 (lu), 2246 (port), 3945 (ste), 4550 (ę), 5871 (dość), 7599 (lu). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6581 […], [kurjer], Wie[z]ie, [Rosji], […]ych, Za[…]ckiego",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 37; units with no value: 1681, 1938, 2308, 5239; grade C or valued differently by the tables: 0336 (kurjer), 9139 (56). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6583 […][64], […], [jakiego], [proszą], […]owany, specjal[…], [jakich], […][ch], […]ą, […]yć, [armji], wysyła[ć]",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 32, 47; units with no value: 1059, 1348, 2546, 3456, 4421, 4941, 6412, 8690; grade C or valued differently by the tables: 0870 (64), 4673 (8), 5652 (ch), 7827 (ch), 8561 (form), 9869 (go). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
+   },
+   {
+    "item": "6584 [najbliż][…][ch], [dniach], […]uje, […], […]ie, […][m], [telegraficznie], polsk[ie], [uprzedzić], pitid[…]cz[…], [łotewskiej], litrow[…]y, …",
+    "blocker": "no-key-material",
+    "detail": "Illegible digits at units 84; units with no value: 0681, 1443, 1820, 1977, 2049, 2357, 2603, 2624, 2925, 4216, 4298, 4798, 4941, 5354, 5491, 5722, 6174, 6452, 7052, 7305, 7387, 8933, 8940, 9688; grade C or valued differently by the tables: 0267 (ia), 0555 (m), 2215 (ch), 2265 (szy), 2589 (gi), 3779 (j), 3846 (an), 5245 (uprzedz), 5652 (ch), 7569 (ei), 8500 (en), 9098 (n), 9569 (ot), 9732 (telegraficznie). No draft of this telegram was found (the drafts of I.301.8.629, 630 and 647 were searched by register number)."
    }
   ]
  }

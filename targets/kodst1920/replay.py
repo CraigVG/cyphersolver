@@ -4,14 +4,14 @@
     python3 targets/kodst1920/replay.py           # this file: hashes, decryptions, key coverage, word counts
 
 The cipher text of each telegram is the body of texts/<doc>_sheet.txt (groups after the indicator; struck groups,
-clear text and annotations left out). sheet_keys.tsv gives the sheet's digit substitution (cipher digit -> frame
+clear text and annotations left out). sheet_keys.tsv gives the digit substitution of each part (cipher digit -> frame
 digit); key.tsv gives the value of each frame unit. The code does not mark word division (a unit can be a word, a
 stem, an ending or a syllable), so DIVIDED is False and words are counted over the words of the reading.
 """
 import os, re, sys, json, hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559', '7168', '6850', '6843', '6732', '6258', '6408', '6419', '7039', '7034', '6678', '6405', '6388', '6367', '6396', '6311', '7035', '6435', '6481', '6410', '6305', '6378', '6394', '6434', '6444', '6478', '6488', '6494', '6497', '6553', '6588', '6662', '7021', '7024', '7033', '7037', '7057', '7160', '7161', '7172', '6736', '6742', '6744', '6747', '6795', '6807', '6808', '6830', '6831', '6309', '6358', '6369', '6370', '6375', '6381', '6391', '6480', '6493', '6496', '6505', '6510', '6579', '6789', '6802', '6809', '6849', '7032', '6733', '6739', '6745', '6750', '6752', '6754', '6835', '6846', '6851', '6402', '6449', '6511', '6551', '6560', '6573', '6659', '6725', '6749', '6796', '6798', '6799', '6800', '6844', '7005', '7013', '7022', '7058', '7166', '6376', '6753', '6303', '6312', '6397', '6432', '6578', '7019', '7170', '6270', '6314', '6363', '6393', '6403', '6420', '6467', '6504', '6566', '6587', '6686', '6691', '7014', '7016', '6491', '6267', '6306', '6308', '6317', '6359', '6361', '6390', '6399', '6401', '6412', '6429', '6437', '6443', '6465', '6476', '6649', '6656', '6657', '6683', '7008', '7010', '7025', '6323', '6360', '6264', '6307', '6357', '6368', '6411', '6426', '6447', '6500', '6555', '6557', '6652', '6658', '6668', '6687', '7163')
+DOCS = ('6731', '6730', '6806', '6841', '6655', '6756', '7020', '7169', '6559', '7168', '6850', '6843', '6732', '6258', '6408', '6419', '7039', '7034', '6678', '6405', '6388', '6367', '6396', '6311', '7035', '6435', '6481', '6410', '6305', '6378', '6394', '6434', '6444', '6478', '6488', '6494', '6497', '6553', '6588', '6662', '7021', '7024', '7033', '7037', '7057', '7160', '7161', '7172', '6736', '6742', '6744', '6747', '6795', '6807', '6808', '6830', '6831', '6309', '6358', '6369', '6370', '6375', '6381', '6391', '6480', '6493', '6496', '6505', '6510', '6579', '6789', '6802', '6809', '6849', '7032', '6733', '6739', '6745', '6750', '6752', '6754', '6835', '6846', '6851', '6402', '6449', '6511', '6551', '6560', '6573', '6659', '6725', '6749', '6796', '6798', '6799', '6800', '6844', '7005', '7013', '7022', '7058', '7166', '6376', '6753', '6303', '6312', '6397', '6432', '6578', '7019', '7170', '6270', '6314', '6363', '6393', '6403', '6420', '6467', '6504', '6566', '6587', '6686', '6691', '7014', '7016', '6491', '6267', '6306', '6308', '6317', '6359', '6361', '6390', '6399', '6401', '6412', '6429', '6437', '6443', '6465', '6476', '6649', '6656', '6657', '6683', '7008', '7010', '7025', '6323', '6360', '6264', '6307', '6357', '6368', '6411', '6426', '6447', '6500', '6555', '6557', '6652', '6658', '6668', '6687', '7163', '6265', '6272', '6298', '6377', '6389', '6395', '6398', '6417', '6425', '6516', '6550', '6576', '6581', '6583', '6584')
 DIVIDED = False
 POLYPHONY = {}
 SOURCES = {'key': 'key.tsv, sheet_keys.tsv', 'transcription': 'texts/<doc>_sheet.txt', 'reading': 'texts/<doc>_reading.md'}
@@ -34,7 +34,7 @@ def sheet_keys():
     return {r['doc']: r for r in _tsv('sheet_keys.tsv')}
 
 
-def body(doc):
+def parts(doc):
     groups = []
     for line in _read(f'texts/{doc}_sheet.txt').split('\n'):
         if line.startswith(('#', '@')):
@@ -50,25 +50,59 @@ def body(doc):
         if doc == '6559':
             line = line.replace('9077[1|0]', '90771')
         groups.extend(line.split())
-    width = 5 if doc in ('6655', '6559', '6258', '6408', '6419', '6678', '6405', '6388', '6367', '6396', '6311', '6410', '6305', '6378', '6394', '6444', '6662', '6309', '6358', '6369', '6370', '6375', '6381', '6391', '6579', '6402', '6659', '6376', '6303', '6312', '6397', '6578', '6270', '6314', '6363', '6393', '6403', '6420', '6566', '6686', '6691', '6267', '6306', '6308', '6317', '6359', '6361', '6390', '6399', '6401', '6412', '6443', '6649', '6656', '6657', '6683', '6323', '6360', '6264', '6307', '6357', '6368', '6411', '6426', '6447', '6557', '6652', '6658', '6668', '6687') else 4
-    if not all(g.isdigit() and len(g) == width for g in groups):
-        raise ValueError(f'{doc}: check the group transcription')
-    stream = ''.join(groups[1:])
-    # Preserve the residue on the sheet and in the decryption. Its function is unknown.
-    tail = {'6258': '614', '6408': '294', '6367': '4', '6410': '5', '6444': '274', '6369': '96', '6375': '10', '6579': '5', '6402': '60', '6659': '38', '6376': '62', '6303': '257', '6312': '74', '6397': '427', '6578': '427', '6314': '8', '6363': '40', '6403': '597', '6420': '761', '6686': '54', '6267': '45', '6306': '971', '6308': '631', '6359': '683', '6361': '2', '6399': '239', '6412': '4', '6443': '2', '6649': '32', '6656': '034', '6323': '1', '6307': '0', '6447': '845', '6652': '561', '6658': '5', '6668': '475', '6687': '3'}.get(doc)
+    width = 5 if doc in ('6655', '6559', '6258', '6408', '6419', '6678', '6405', '6388', '6367', '6396', '6311', '6410', '6305', '6378', '6394', '6444', '6662', '6309', '6358', '6369', '6370', '6375', '6381', '6391', '6579', '6402', '6659', '6376', '6303', '6312', '6397', '6578', '6270', '6314', '6363', '6393', '6403', '6420', '6566', '6686', '6691', '6267', '6306', '6308', '6317', '6359', '6361', '6390', '6399', '6401', '6412', '6443', '6649', '6656', '6657', '6683', '6323', '6360', '6264', '6307', '6357', '6368', '6411', '6426', '6447', '6557', '6652', '6658', '6668', '6687', '6265', '6272', '6298', '6377', '6389', '6395', '6398', '6417', '6425', '6576', '6581', '6583', '6584') else 4
+    # // precedes a change group or a new transmission's indicator.
+    blocks = [[]]
+    for g in groups:
+        if g == '//':
+            blocks.append([])
+        elif not re.fullmatch(r'[0-9?]+', g) or len(g) != width:
+            raise ValueError(f'{doc}: check the group transcription')
+        else:
+            blocks[-1].append(g)
+    keys = sheet_keys()
+    labels = [doc] + [f'{doc}.{i}' for i in range(2, len(blocks) + 1)]
+    if set(labels) != {k for k in keys if k == doc or k.startswith(doc + '.')}:
+        raise ValueError(f'{doc}: part count differs from sheet_keys.tsv')
+    for label, block in zip(labels, blocks):
+        k = keys[label]
+        if len(block) < 2 or block[0] != k['indicator'] or sorted(k['tau']) != list('0123456789'):
+            raise ValueError(f'{label}: invalid indicator or substitution')
+        gs = regroup(label, ''.join(block[1:]))
+        if len(blocks) > 1 and len(gs) != int(k['body_groups']):
+            raise ValueError(f'{label}: wrong part length')
+        yield label, block[0], gs, k['tau']
+
+
+def regroup(doc, stream):
+    # A part's residue never joins the following part.
+    tail = {'6258': '614', '6408': '294', '6367': '4', '6410': '5', '6444': '274', '6369': '96', '6375': '10', '6579': '5', '6402': '60', '6659': '38', '6376': '62', '6303': '257', '6312': '74', '6397': '427', '6578': '427', '6314': '8', '6363': '40', '6403': '597', '6420': '761', '6686': '54', '6267': '45', '6306': '971', '6308': '631', '6359': '683', '6361': '2', '6399': '239', '6412': '4', '6443': '2', '6649': '32', '6656': '034', '6323': '1', '6307': '0', '6447': '845', '6652': '561', '6658': '5', '6668': '475', '6687': '3', '6265': '24', '6298': '9', '6377': '306', '6389': '542', '6395': '4', '6398': '50', '6425': '943'}.get(doc)
     if tail:
         if not stream.endswith(tail):
             raise ValueError(f'{doc}: unexpected terminal digits')
         stream = stream[:-len(tail)]
     if len(stream) % 4:
         raise ValueError(f'{doc}: incomplete four-digit unit')
-    return groups[0], [stream[i:i+4] for i in range(0, len(stream), 4)]
+    return [stream[i:i+4] for i in range(0, len(stream), 4)]
+
+
+def body(label):
+    """Fit one part at a time, using only legible units."""
+    for name, ind, gs, _ in parts(label.split('.')[0]):
+        if name == label:
+            return ind, [g for g in gs if '?' not in g]
+    raise ValueError(f'{label}: unknown part')
 
 
 def units(doc):
-    tau = sheet_keys()[doc]['tau']
-    ind, gs = body(doc)
-    return ind, [(g, ''.join(tau[int(x)] for x in g)) for g in gs]
+    us = []
+    for label, ind, gs, tau in parts(doc):
+        if label == doc:
+            first = ind
+        # Leave every unknown digit in place. No wildcard lookup in key.tsv.
+        table = str.maketrans('0123456789', tau)
+        us.extend((g, g.translate(table)) for g in gs)
+    return first, us
 
 
 def mechanical():
@@ -134,6 +168,8 @@ def check():
             bad.append(f'hash differs: {name}')
     # 2. decryption files are the key output
     K = key()
+    if any('?' in u for u in K):
+        bad.append('an unread unit cannot be a key entry')
     for doc in DOCS:
         ind, lines = decryption_lines(doc)
         rows = [l.split('\t') for l in _read(f'texts/{doc}_decryption.txt').split('\n') if l and not l.startswith('#')]
@@ -143,7 +179,7 @@ def check():
             bad.append(f'{doc}: decryption file is not the key output')
         if sheet_keys()[doc]['indicator'] != ind:
             bad.append(f'{doc}: indicator differs from sheet_keys.tsv')
-        missing = [u for _, u in units(doc)[1] if u not in K]
+        missing = [u for _, u in units(doc)[1] if '?' not in u and u not in K]
         if missing:
             bad.append(f'{doc}: units without a key value: {missing}')
     # 3. counts against the profile

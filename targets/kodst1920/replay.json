@@ -7,35 +7,35 @@
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 3943,
+  "exact": 4541,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 478,
+  "marked": 523,
   "silent": 0,
   "dropped": 0,
-  "unread": 100,
-  "no-value": 1102,
-  "added": 46,
-  "counted": 4521,
-  "exact_pct": 87.2,
-  "exact_iy_pct": 87.2,
-  "exact_iy_polyphony_pct": 87.2,
+  "unread": 127,
+  "no-value": 1406,
+  "added": 60,
+  "counted": 5191,
+  "exact_pct": 87.5,
+  "exact_iy_pct": 87.5,
+  "exact_iy_polyphony_pct": 87.5,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 7816,
+  "exact": 8950,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 128,
+  "marked": 143,
   "silent": 0,
   "dropped": 0,
-  "unread": 98,
-  "no-value": 1369,
+  "unread": 123,
+  "no-value": 1691,
   "added": 0,
-  "counted": 8042,
-  "exact_pct": 97.2,
-  "exact_iy_pct": 97.2,
-  "exact_iy_polyphony_pct": 97.2,
+  "counted": 9216,
+  "exact_pct": 97.1,
+  "exact_iy_pct": 97.1,
+  "exact_iy_polyphony_pct": 97.1,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -43,20 +43,24 @@
  "declared_polyphony": {},
  "values_read_per_sign": {
   "9667": {
-   "m": 29,
+   "m": 31,
    "u": 1,
    "y": 1
   },
   "0680": {
-   "u": 34,
+   "u": 39,
    "h": 1
   },
+  "1636": {
+   "n": 9,
+   "g": 1
+  },
   "2937": {
-   "u": 26,
+   "u": 32,
    "b": 1
   },
   "9098": {
-   "n": 3,
+   "n": 4,
    "i": 2
   }
  },

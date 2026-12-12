@@ -1,5 +1,7 @@
 # Digit substitution of each cipher sheet: cipher digit 0..9 -> frame digit (tau[c]). Refit by fit.py.
 # The 640 sheets have their recorded frame counts subtracted first. struck = body positions (1-based) cancelled in red on the sheet.
+# .2, .3, ... continue the same document after // on its sheet. The next indicator column holds the change group or new indicator.
+# body_groups counts four-digit units, including damaged ones. Exclude residue and fit each part separately.
 doc	register	sheet	indicator	tau	body_groups	struck
 6731	228/II	CAW-WBH I.301.8.652 part 1, PDF p. 39	1936	2684739150	17	
 6730	222a/II	CAW-WBH I.301.8.652 part 1, PDF p. 37	2176	5376190842	24	
@@ -167,3 +169,18 @@ doc	register	sheet	indicator	tau	body_groups	struck
 6668	42967	CAW-WBH I.301.8.640 part 7, PDF p. 50	59284	5674398210	128	-
 6687	44072	CAW-WBH I.301.8.640 part 7, PDF p. 98	50247	4917305628	41	-
 7163	28706	CAW-WBH I.301.8.640 part 4, PDF pp. 105-106	4762	2634578910	52	-
+6265	51284	CAW-WBH I.301.8.640 part 1, PDF p. 49	63277	4653278910	77	-
+6272	54481	CAW-WBH I.301.8.640 part 1, PDF p. 59	69744	9870613542	165	-
+6298	52146	CAW-WBH I.301.8.640 part 1, PDF p. 81	30955	7018954263	111	-
+6377	48433	CAW-WBH I.301.8.640 part 3, PDF p. 4	30644	3170289546	78	-
+6389	50144	CAW-WBH I.301.8.640 part 3, PDF p. 24	61926	3784926015	108	-
+6395	47586	CAW-WBH I.301.8.640 part 3, PDF p. 31	51539	6520487193	106	-
+6398	49166	CAW-WBH I.301.8.640 part 3, PDF p. 43	41588	3682907451	42	-
+6417	58409	CAW-WBH I.301.8.640 part 2, PDF p. 54	69844	1842936075	160	-
+6425	55460	CAW-WBH I.301.8.640 part 2, PDF p. 64	69846	0645928731	123	-
+6516	35933	CAW-WBH I.301.8.640 part 5, PDF p. 125	3045	4710256389	137	-
+6550	36957	CAW-WBH I.301.8.640 part 6, PDF p. 19	5639	0365912748	64	-
+6576	38963	CAW-WBH I.301.8.640 part 6, PDF p. 110	63896	2190567843	90	-
+6581	39868	CAW-WBH I.301.8.640 part 6, PDF p. 124	63749	7641235980	40	-
+6583	39903a	CAW-WBH I.301.8.640 part 6, PDF p. 127	42876	3816029547	70	-
+6584	39478	CAW-WBH I.301.8.640 part 6, PDF p. 128	61738	0123456789	125	-
