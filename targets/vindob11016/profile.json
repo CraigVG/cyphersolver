@@ -242,7 +242,7 @@
   "verification": [
    "none"
   ],
-  "notes": "The 1894 groups map to lines 5, 8 and 11 of the reunited drawing. No confirmed plaintext. The measured document above covers the earlier lower section only. See NOTES.md for the expanded witness.",
+  "notes": "The 1894 groups map to lines 5, 8 and 11 of the reunited drawing. No confirmed plaintext. The measured document above covers the earlier lower section only. See NOTES.md for the expanded witness. The reunited drawing and the join come from Claudia Szemethy, ÖNB blog of 30 November 2026 (Figure 7); she has no id in contributors.json, so the source is named here and not in credits.",
   "credits": [
    {
     "who": "minimumnz",
