@@ -1,7 +1,7 @@
 """Replay the exploratory frequency sweep for the seven Pope–Ferguson groups.
 
-Run with Python, NumPy, the 1888 Slater rank index (number and word in the
-first two TSV columns), and the word counts from norvig.com/ngrams/count_1w.txt.
+Run python3 sweep.py with NumPy. The default inputs are the 1888 Slater index
+(number and word) and the first 20,000 rows of norvig.com/ngrams/count_1w.txt.
 The index is obtained from the Internet Archive scan telegraphiccodet00slatuoft
 and its OCR. Numbered entries absent from the OCR get zero weight unless
 added below from the printed pages. The sweep scores words individually.
@@ -56,7 +56,7 @@ def main(index, counts):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("index", type=Path)
-    parser.add_argument("counts", type=Path)
+    parser.add_argument("index", type=Path, nargs="?", default=HERE / "slater_index.tsv")
+    parser.add_argument("counts", type=Path, nargs="?", default=HERE / "count_1w_top20000.tsv")
     args = parser.parse_args()
     main(args.index, args.counts)

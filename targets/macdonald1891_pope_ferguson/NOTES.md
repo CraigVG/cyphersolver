@@ -1,6 +1,6 @@
 # Joseph Pope to Donald Ferguson, 6 February 1891
 
-Pope relays Howlan’s preference for Jenkins over the Speaker as a candidate in the federal election. 7 of 9 cipher words read (0.778). 2 holes. The Cyphersolver short-text floor applies. The Pope offset rests on this telegram. Its reading remains a candidate pending a separate witness.
+**Read in part under a proposed key.** With Slater offset −970, Pope appears to relay Howlan’s preference for Jenkins over the Speaker. Seven of nine cipher words are unbracketed (0.778). The two doubtful words count as holes. The offset itself has no second witness, so the short-text floor is not used.
 
 ## Document
 
@@ -10,7 +10,11 @@ The [Dictionary of Canadian Biography](https://www.biographi.ca/en/bio/6566) ide
 
 ## Method
 
-**Key recovered from ciphertext-only.** An offset sweep on seven legible code words put −970 first under the review’s frequency score. The grammar and election context support the reading. Brown’s Ferguson offsets differ, and there is no second −970 telegram. Brown established the use of Slater’s book in this correspondence. His sheet lists other Ferguson offsets. The manuscript reading and the proposed −970 for this telegram are the contribution. The seven-group frequency sweep ranks −970 first, but random samples can match its score. See `sweep.py` and `sweep_out.txt`.
+Matthew Brown identified Slater’s codebook in this correspondence. His April 1891 Pope–Ferguson entries give +880 and +875. Neither supplies a rule for 6 February. The election context identifies a possible Speaker but gives no evidence of Howlan’s preference. The two phrases “Jenkins much more strong candidate than Speaker Assembly” and “Fearing weather” remain conjectural.
+
+The proposed offset −970 ranks first among 25,000 offsets under the frequency score for seven legible groups. In 24 of 499 random samples at least one offset scored as well. The ranking depends on the scoring rule. It cannot establish the key.
+
+Run `python3 sweep.py` here with NumPy and compare the output with [sweep_out.txt](sweep_out.txt). The folder supplies the two columns used from the [1888 Slater OCR](https://archive.org/details/telegraphiccodet00slatuoft) in `slater_index.tsv` and the first 20,000 rows of [Peter Norvig’s word counts](https://norvig.com/ngrams/count_1w.txt) in `count_1w_top20000.tsv`. Later ranks have zero weight. The script lists the corrections from the printed pages.
 
 ## Transcription doubts
 

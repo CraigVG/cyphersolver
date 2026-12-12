@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "pope_ferguson-1891-02-06",
-   "read": "read",
+   "read": "read in part",
    "date": "6 February 1891",
    "year": 1891,
    "country": "Canada",
@@ -93,7 +93,7 @@
    "technique": [
     "exhaustive search"
    ],
-   "what": "An offset sweep on seven legible code words put −970 first under the review’s frequency score. The grammar and election context support the reading. Brown’s Ferguson offsets differ, and there is no second −970 telegram.",
+   "what": "The sweep of seven words ranks −970 first with this score. In 24 of 499 random trials a shift scored at least as well. Brown’s other Ferguson offsets differ. The proposed key rests on this wire alone.",
    "result": "partial"
   },
   {
@@ -130,13 +130,13 @@
    "verdict": "too short",
    "notes": "claimed per-occurrence score -2.182; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached n/a"
   },
-  "class": "read",
-  "key": "recovered",
-  "method": "key recovered from ciphertext-only",
-  "method_basis": "An offset sweep on seven legible code words put −970 first under the review’s frequency score. The grammar and election context support the reading. Brown’s Ferguson offsets differ, and there is no second −970 telegram.",
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "Brown identified Slater’s printed codebook in the correspondence. The proposed private offset −970 comes from testing all 25,000 shifts on seven legible words of this wire. No second witness establishes the offset.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "decipherment with ambiguous key"
   ],
   "fraction_read": 0.778,
   "fraction_read_method": "measured",
@@ -186,16 +186,15 @@
     "transcription": "transcription_pope_ferguson.txt",
     "decryption": "decryption_pope_ferguson.txt",
     "reading": "reading_pope_ferguson.md",
-    "state": "read",
+    "state": "read in part",
     "language": "en",
     "cipher_markup": "⟦⟧",
     "cipher_words": 9,
     "holes": 2,
     "read_share": 0.778,
-    "floor_used": true,
-    "summary": "Pope relays Howlan’s preference for Jenkins over the Speaker as a candidate in the federal election."
+    "summary": "Under the proposed offset −970, Pope appears to relay Howlan’s preference for Jenkins over the Speaker as a candidate in the federal election."
    }
   ],
-  "notes": "The repository’s short-text floor applies. OpenAI GPT-6.3 Astra made the initial transcriptions, offset searches and readings. Claude Opus 5.5 collated the press copies and printed codebook rows and tested the offsets. OpenAI GPT-6.2 Sol re-read the disputed Tupper and Van Horne groups and all nine Pope groups, then checked sources and packaged the readings. The second reader had six proposed spellings in view. Craig Vander Galien directed the work. The image checks were performed by the named models."
+  "notes": "The proposed key remains uncertain, so the short-text floor is not used. The counts are conditional on −970. OpenAI GPT-6.3 Astra made the initial transcriptions, offset searches and readings. Claude Opus 5.5 collated the press copies and printed codebook rows and tested the offsets. OpenAI GPT-6.2 Sol re-read the disputed Tupper and Van Horne groups and all nine Pope groups, then checked sources and packaged the readings. The second reader had six proposed spellings in view. Craig Vander Galien directed the work. The image checks were performed by the named models."
  }
 }

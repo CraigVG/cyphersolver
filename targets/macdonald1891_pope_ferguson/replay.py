@@ -3,7 +3,7 @@
     python3 docs/_replay.py macdonald1891_pope_ferguson --check     # the repository's replay: reading against key output
     python3 targets/macdonald1891_pope_ferguson/replay.py           # this file: hashes, key arithmetic, decryption, word counts
 
-Pope relays Howlan’s preference for Jenkins over the Speaker as a candidate in the federal election.
+Under the proposed offset −970, Pope appears to relay Howlan’s preference for Jenkins over the Speaker as a candidate in the federal election.
 A code word is one word of Slater's Telegraphic Code; key.tsv gives, for each word as it stands on the document, the
 Slater word, its printed number, the private number and the plain word printed at code number - private number. The
 cipher marks word division (one code word, one plain word), so DIVIDED is True. Only the message body is replayed:
