@@ -211,6 +211,14 @@
         "translation": "telegrams/6957/translation.md",
         "summary": "By order of the army commander the addressees are to report by 12 o'clock on 1 July the returns of trophies for 1–30 June; signed by the chief of staff of the 12th Army Sedachev and by Krauklis.",
         "note": "Two copies; a letter counts when it stands in either. ф and х of трофеях have no table value.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1979 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "6957 reads as a coherent order (report trophies 1-30 June by noon 1 July; signatories) and agrees with Nowik's printed Polish order 1914. Raw, with holes: B. AI read of the Russian; a human reader may overrule."
+        },
         "cipher_words": 25,
         "holes": 4,
         "read_share": 0.84
@@ -226,6 +234,14 @@
         "translation": "telegrams/6965/translation.md",
         "summary": "Operational report from Novograd-Volynsk, 3 July 1920: a unit reached and occupied the district of Gorodishche, Andruseev and Sinev; after a gap, Goshcha and Simonovo and contact with the 44th Rifle Division.",
         "note": "Part 1 only. Goshcha and Simonovo stay marked as restorations.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #1979 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-12",
+          "reader_kind": "model",
+          "independent": true,
+          "note": "6965 builds coherent but partial sentences (occupation of Gorodishche, Andruseev, Sinev; Goshcha, Simonovo; contact with the 44th Rifle Division) agreeing with Nowik's report 1891/op; 11 of 24 words unread. Raw, with holes: B. AI read of the Russian; a human reader may overrule."
+        },
         "cipher_words": 24,
         "holes": 11,
         "read_share": 0.542
