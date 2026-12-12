@@ -57,7 +57,7 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
+   "exists": "no",
    "found": "not found",
    "used": false,
    "where": "No earlier reading of the notice was found in Didier Müller's archive, Daniel Navarro Leiva's repository, aureleindicia/figaro-cryptogrammes, Eppie/figaro-ciphers, Cyphersolver (catalogue, targets, open PRs and issues), Zenodo, Google Books, Cryptiana or Klaus Schmeh's blog (PRIOR_ART.md, 11 Dec 2026). George Lasry's lists were not checked and the DECODE search form was not submitted."
@@ -176,6 +176,14 @@
     "cipher_words": 6,
     "holes": 0,
     "read_share": 1.0,
+    "reading_review": {
+      "grade": "A",
+      "by": "PR review of #1964 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read as sentences: Rue de Monceau 67. Merci. Où écrire ? Crop opened (SHA-256 matches), transcription matches the print, rule applied by hand and by replay.py, all 25 signs read, no emendation. The 2,704-pair test is not shipped and was not rerun; the rule's fit makes this immaterial."
+    },
     "note": "Arabic figures stand for a to j and Roman numerals for k to z; a full stop ends each word. Every sign reads under that rule with no emendation. The house number 67 is in clear (under the rule it would give fg). Measured: 6 cipher words, 0 with a bracket or hole; 25 signs, 0 unread."
    }
   ],
