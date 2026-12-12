@@ -241,6 +241,14 @@
     "cipher_words": 229,
     "holes": 61,
     "read_share": 0.7336,
+    "reading_review": {
+      "grade": "B",
+      "by": "PR review of #1959 (AI agent, for the maintainers); not a person",
+      "date": "2026-12-12",
+      "reader_kind": "model",
+      "independent": true,
+      "note": "Read reading.md and translation.md as Spanish and English sentences: coherent throughout; holes are single-letter repairs or supplied letters (30 of 49 sentences clean); word division, accents and punctuation are editorial. Checked against the transcription and key by replay.py (168/229). Scan not opened by the reviewer."
+    },
     "note": "168 of 229 cipher words read exactly; 61 words carry a replaced, supplied or left-out letter (30 slipped and 44 illegible signs, 4 letters missing from the sheet, one letter left out), all marked in the reading and listed in slips.tsv; counted by replay.py. Seven exact words (jefe 6, mensaje 1) rest on the pair j/k added here."
    }
   ],
