@@ -122,7 +122,6 @@
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "first_break": true,
   "contribution": [
    "transcription",
    "key recovered"
