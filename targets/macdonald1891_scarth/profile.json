@@ -183,6 +183,14 @@
   "texts": [
    {
     "doc": "scarth-1891-02-07",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1996 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in decryption_scarth.txt and reading_scarth.md: with the offset -3449 (Brown rule -3456+day, 7 Feb) the output reads as English advice about risking a present position; two of six cipher words (syncope, looseness) are holes chosen with the key in view and stay marked. Short-text floor used. B: coherent, two uncertain words. Scan not rechecked by the reviewer."
+    },
     "label": "Sir John A. Macdonald to W. B. Scarth, 7 February 1891",
     "transcription": "transcription_scarth.txt",
     "decryption": "decryption_scarth.txt",
