@@ -1224,6 +1224,14 @@
     "date": "2026-12-12",
     "source": "PR #1851",
     "note": "With OpenAI Codex: a further reading of disputed groups on 90R-93L (sysA_1616/letter90/*-third-reading.tsv) and the replay against Kvant's D (replay_third_reading.py)."
+   },
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "date": "2026-12-12",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2019",
+    "covers": "letter 90 (90R-93L)",
+    "note": "With OpenAI Codex (PR #2019): image tests of the disputed digits at 90R05, 90R13, 90R17 g10, 92R15 g10 and 90R03, and replays of 732, the 91L additions and 91R16. Proposals only; none adopted into the key or the counts."
    }
   ],
   "method_basis": "Main target remains unsolved; separately, an existing archival key219 was applied to the printed1771 fragments, yielding a literal decode with uncertain expansions.",
