@@ -214,6 +214,14 @@
   "texts": [
    {
     "doc": "macdonald-caron-1890-07-21",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1984 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-12",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read as sentences in decryption_caron.txt and reading_caron.md: the output is an English sentence (you can say election of opponent will not improve chance of success); the offset 1021 ranks first of 25,000 on word frequency and equals 1000 plus the day, as in the two Caron wires of January and February 1891. Two holes (say, opponent) remain marked. B: coherent, two uncertain words. Scan not rechecked by the reviewer; date of the telegram is probable only."
+    },
     "label": "To Caron, probably 21 July 1890",
     "transcription": "transcription_caron.txt",
     "decryption": "decryption_caron.txt",
