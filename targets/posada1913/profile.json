@@ -1,0 +1,260 @@
+{
+  "target": "posada1913",
+  "schema_version": 1,
+  "title": "José Posada on retaking Torreón, incomplete telegram, Mexico [1913]",
+  "documents": [
+    {
+      "id": "posada",
+      "read": "read in part",
+      "shelfmark": "Centro de Estudios de Historia de México, Fondo DLXXIII, DLXXIII.1.30.5-49",
+      "date": "Undated [1913, CEHM]",
+      "year": 1913,
+      "country": "Mexico",
+      "route": "José Posada to an unidentified recipient, place unspecified",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear prose around nine runs of figures. No accompanying decipherment."
+      },
+      "length": {
+        "tokens": 90,
+        "distinct": 44,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://www.cehm.org.mx/Buscador/FichaBasica/137847?Tipo=A",
+        "image_quality": "fair",
+        "notes": "Sheets (2) and (3). Hyphenated pairs, 00 treated as 100. Three doubtful pairs marked ?. The visible 41 in R7 is retained."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Four cyclic alphabets starting with L, P, X and F. The fourth stops at 00 = 100. The 44 observed signs include three doubtful occurrences.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2",
+      "separation": "mixed"
+    },
+    "distinct_symbols": 44,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading located. The exact HathiTrust phrase returned no hits. Broader checks and complete copies of Narváez (2019) and Fabela remain outstanding. See PRIOR_ART.md."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "tools": [
+      "Cyphersolver es-modern four-gram model",
+      "Simulated annealing",
+      "Exhaustive four-band search and shuffled refits (recover.py)"
+    ],
+    "models": [
+      "Google Gemini (transcription, key discovery, reading and internal recheck)",
+      "OpenAI Codex (internal image and key review, text preparation, replay and controls)"
+    ],
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13"
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Transcribed both surviving sheets. The first sheet is absent and the recipient is unknown.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "A homophonic search by simulated annealing on the nine cipher runs suggested a four-band alphabet. All runs were available to the solver.",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "what": "Compared the images and two further transcriptions. A provisional transcription substituted 49 for 41 to produce López. The written 41 gives d. Three other digit pairs remain doubtful.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Scored every combination of four shifts. The same setting wins on all groups, runs 2, 3, 5 and 6 alone, and sheet (3) alone. These splits are retrospective.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Refit all four shifts after each of 199 shuffles of the 90 groups, keeping the run lengths. No shuffled maximum reached the observed score. This test is conditional on the proposed cipher family.",
+      "result": "worked",
+      "technique": [
+        "statistical test",
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "Retained the opening fragment and four qualified words as holes. The literal surname is Dópez. The reading marks the editorial initial in [L]ópez.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 90 tokens, 44 types, es-modern order 4: reading -2.514 per letter; random keys -6.003 (z 7.7); key annealed onto shuffled ciphertext best -2.383 (mean -2.456, z -0.8); annealer on the real text -2.271. Verdict: underdetermined.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-13",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 90,
+      "types": 44,
+      "tokens_per_type": 2.05,
+      "score": -2.514,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.003,
+          "sd": 0.451,
+          "max": -4.572,
+          "z": 7.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.456,
+          "sd": 0.073,
+          "max": -2.383,
+          "z": -0.8,
+          "p": 0.8571
+        }
+      },
+      "power": -2.271,
+      "verdict": "underdetermined",
+      "notes": "Whole cipher in order, with all 90 primary readings and no emendations. The unconstrained substitution test is underdetermined. With clear-text breaks retained it is too short. The four-shift refit control is reported separately."
+    },
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The shift search uses only two-digit groups and their run boundaries. The clear prose and the proposed names are outside the fit.",
+    "key_file": "key.tsv",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py counts only the words within cipher marks. The opening fragment, three uncertain readings and one emended surname are five holes. The missing sheet has unknown extent and is excluded.",
+    "verification": [
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "date": "2026-12-13",
+        "note": "Craig Vander Galien, with Gemini and Codex. Catalogue 1468, Cyphersolver Mexico survey."
+      },
+      {
+        "who": "dudout",
+        "role": "pointer",
+        "date": "2026-10-29",
+        "note": "Brice Dudout identified this item as unread and distinguished it from his Clave 109 telegrams in rubio1913.",
+        "source": "https://bdudout.github.io/europe-chiffree/en/documents.html#rubio-1913"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "posada",
+        "label": "DLXXIII.1.30.5-49 · José Posada, sheets (2) and (3)",
+        "state": "read in part",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.tsv",
+        "reading": "reading.txt",
+        "translation": "translation.txt",
+        "cipher_markup": "⟦⟧",
+        "summary": "Posada urges the recapture of Torreón, questions a commander’s ability and asks for freedom of action for whoever is sent.",
+        "cipher_words": 14,
+        "holes": 5,
+        "read_share": 0.6429,
+        "note": "Nine firm words. The fragment …llez and the qualified [T?]rucy, {Casso}, Dópez (editorial [L]ópez) and de[j?]ársele remain holes."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "R1, …llez and the lost opening",
+        "blocker": "too-short",
+        "detail": "Only four letters survive here. Sheet (1) is missing, extent unknown."
+      },
+      {
+        "item": "R4, [T?]rucy",
+        "blocker": "illegible",
+        "detail": "An overwritten first digit leaves 31 or 21 possible."
+      },
+      {
+        "item": "R7, {Casso}",
+        "blocker": "illegible",
+        "detail": "The third pair looks like 30 but could be 20."
+      },
+      {
+        "item": "R7, Dópez or editorial [L]ópez",
+        "blocker": "no-key-material",
+        "detail": "41 gives d. No contemporary copy or key resolves the intended spelling."
+      },
+      {
+        "item": "R9, de[j?]ársele",
+        "blocker": "illegible",
+        "detail": "The blotted pair may be 25 or 45."
+      }
+    ],
+    "fraction_read": 0.6429
+  }
+}
