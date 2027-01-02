@@ -105,7 +105,7 @@ No prior decipherment or edition of `BYU Vault MSS 771` (`#2077`) or `Vault MSS 
 
 The first edition covers MSS 771 items 6, 16 and 21, the cipher in item 19, item 26 p. 1 L01–L02, and the MSS 518 companion. Items 12, 13, 14, 18, 25 and 26 were filed on 30 Dec 2026 (next section).
 
-- MSS 771 items 7, 9 and 15 still await a filed transcription and reading. Brice Dudout reported decoding items 7 and 9 and a test on item 15 in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Item 22 has no cipher, by Craig Vander Galien's report.
+- MSS 771 items 7, 9 and 15 are in `items_7_9_15/` (Craig Vander Galien, with Gemini and Claude, 2 January 2027): 1,064 of 1,290 cipher words. Every open word is in `items_7_9_15/gaps.tsv`. Brice Dudout decoded items 7 and 9 first and tested a value on item 15 in [PR #1017](https://github.com/dbourdeau/cyphersolver/pull/1017). Item 22 has no cipher, by Craig Vander Galien's report.
 
 ## Six more letters of MSS 771 (`items_5493/`, Craig Vander Galien, issue #5493, 30 Dec 2026)
 
